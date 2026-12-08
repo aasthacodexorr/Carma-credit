@@ -59,11 +59,11 @@ export default function NotFound() {
                 <div className="mt-8 flex flex-wrap flex-col md:flex-row items-center justify-center gap-4">
               <Link
                 href="/financing"
-                className="inline-flex items-center justify-center rounded-full border-2 border-white bg-[#ff385c] px-8 py-3.5 text-[16px] font-semibold text-white transition-all duration-300 hover:scale-[1.03] hover:opacity-90"
+                className="inline-flex items-center justify-center rounded-full bg-[#FF6B35] px-8 py-3.5 text-[16px] font-bold text-[#002D42] transition-all duration-300 hover:scale-[1.03] hover:bg-[#002D42] hover:text-white"
               >
                 Get Pre-Approved
               </Link>
-              <Link href="/trade-in-my-car" className="inline-flex items-center justify-center rounded-full border-2 border-white bg-[#6632d6] px-[56px] md:px-8 py-3.5 text-[16px] font-semibold text-white transition-all duration-300 hover:scale-[1.03] hover:opacity-90">
+              <Link href="/trade-in-my-car" className="inline-flex items-center justify-center rounded-full bg-[#002D42] px-[56px] md:px-8 py-3.5 text-[16px] font-semibold text-white transition-all duration-300 hover:scale-[1.03] hover:opacity-90">
                 Sell my Car
               </Link>
             </div>

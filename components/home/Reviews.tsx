@@ -248,7 +248,7 @@ const Reviews = () => {
   }, [slidesToShow]);
 
   const arrowClass =
-    "flex h-12 w-12 shrink-0 cursor-pointer items-center justify-center rounded-full border border-black/10 bg-white text-[#121212] transition-transform hover:scale-105 hover:border-[#ff385c] hover:text-[#ff385c]";
+    "flex h-12 w-12 shrink-0 cursor-pointer items-center justify-center rounded-full border border-black/10 bg-white text-[#002D42] transition-transform hover:scale-105 hover:border-[#FF6B35] hover:text-[#FF6B35]";
 
   return (
     <section
@@ -264,7 +264,7 @@ const Reviews = () => {
       <div className="mx-auto max-w-[1480px] px-5 sm:px-12 xl:px-14">
         <Reveal className="mb-8 flex flex-col items-start justify-between gap-4 md:mb-10 md:flex-row md:items-end">
           <div>
-            <h2 className="max-w-[560px] text-[clamp(1.75rem,4vw,2.5rem)] font-extrabold leading-[1.15] tracking-[-0.6px] text-[#0F1B3D]">
+            <h2 className="max-w-[560px] text-[clamp(1.75rem,4vw,2.5rem)] font-extrabold leading-[1.15] tracking-[-0.6px] text-[#002D42]">
               People Like You. Approved for What&apos;s Next.
             </h2>
           </div>
@@ -307,19 +307,19 @@ const Reviews = () => {
                     </div>
 
                     <div className="flex flex-1 flex-col p-5">
-                      <p className="text-[14.5px] leading-relaxed text-[#3a3a3a]">
+                      <p className="text-[14.5px] leading-relaxed text-[#555555]">
                         &ldquo;{r.text}&rdquo;
                       </p>
 
                       <div className="mt-auto pt-4">
-                        <span className="block h-[3px] w-8 rounded-full bg-[#ff385c]" />
+                        <span className="block h-[3px] w-8 rounded-full bg-[#FF6B35]" />
 
-                        <h3 className="mt-3 text-[15px] font-bold text-[#0F1B3D]">
+                        <h3 className="mt-3 text-[15px] font-bold text-[#002D42]">
                           {r.name}
                         </h3>
 
                         {r.location && (
-                          <p className="text-[13px] text-[#6b6b6b]">
+                          <p className="text-[13px] text-[#555555]">
                             {r.location}
                           </p>
                         )}
@@ -367,7 +367,7 @@ const Reviews = () => {
           {Array.from({ length: reviews.length }).map((_, i) => (
             <span
               key={i}
-              className={`h-2 w-2 rounded-full transition-colors duration-300 ${i === activeDot ? "bg-[#ff385c]" : "bg-[#d9d9d9]"
+              className={`h-2 w-2 rounded-full transition-colors duration-300 ${i === activeDot ? "bg-[#FF6B35]" : "bg-[#d9d9d9]"
                 }`}
             />
           ))}

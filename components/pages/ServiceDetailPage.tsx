@@ -155,7 +155,7 @@ export default async function ServicePage({ params }: PageProps) {
       </section>
 
       {/* SECTION 2: Alert Message Intro Container */}
-      <section className="w-full py-8 md:py-5 bg-[#e6f4ff]">
+      <section className="w-full py-8 md:py-5 bg-[#FFF0E8]">
         <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-16 py-0 xl:py-8 text-center text-base md:text-[20px] text-slate-900 tracking-wide flex flex-col gap-1">
           <p>{currentData.introText1}</p>
           <p>{currentData.introText2}</p>
@@ -214,7 +214,7 @@ export default async function ServicePage({ params }: PageProps) {
       </section>
 
       {/* SECTION 4: Dual Box Highlights Grid */}
-      <section className="w-full py-12 bg-[#e6f4ff]">
+      <section className="w-full py-12 bg-[#FFF0E8]">
         <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-16">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
 
@@ -456,7 +456,7 @@ export default async function ServicePage({ params }: PageProps) {
       <section className="w-full border-t border-slate-100 bg-white py-14 md:py-16">
         <div className="mx-auto max-w-7xl px-6 md:px-12 lg:px-16">
           <div className="mb-8 md:mb-10">
-            <p className="mb-2 text-[13px] font-semibold uppercase tracking-[0.14em] text-[#6632d6]">
+            <p className="mb-2 text-[13px] font-semibold uppercase tracking-[0.14em] text-[#FF6B35]">
               FAQs
             </p>
             <h2 className="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">

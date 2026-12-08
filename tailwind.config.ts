@@ -21,7 +21,7 @@ export default {
 
       fontFamily: {
         kalam: ['var(--font-kalam)', 'cursive'],
-        sans: ["Lato", "sans-serif"],
+        sans: ['var(--font-plus-jakarta)', '"Plus Jakarta Sans"', 'sans-serif'],
         carmax: ["Carmax Variable", "sans-serif"],
       },
 

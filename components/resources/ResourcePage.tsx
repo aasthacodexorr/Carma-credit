@@ -26,10 +26,10 @@ const ResourcePage = ({ title, eyebrow, intro, children }: ResourcePageProps) =>
     <>
       <Header />
       <main className="dw-font min-h-screen bg-white">
-        <section className="bg-[#6632d6] px-4 py-12 text-white md:px-8 md:py-16">
+        <section className="bg-[#002D42] px-4 py-12 text-white md:px-8 md:py-16">
           <div className="mx-auto max-w-[960px]">
             {eyebrow && (
-              <p className="mb-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-white/80">
+              <p className="mb-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-[#FF6B35]">
                 {eyebrow}
               </p>
             )}
@@ -42,7 +42,7 @@ const ResourcePage = ({ title, eyebrow, intro, children }: ResourcePageProps) =>
           </div>
         </section>
 
-        <nav className="border-b border-[#E6E6E6] bg-[#F4F6F7] px-4 md:px-8">
+        <nav className="border-b border-[#E6E6E6] bg-[#F3F3F3] px-4 md:px-8">
           <div className="mx-auto flex max-w-[960px] gap-2 overflow-x-auto py-3">
             {RESOURCE_LINKS.map((link) => {
               const active = pathname === link.href;
@@ -52,8 +52,8 @@ const ResourcePage = ({ title, eyebrow, intro, children }: ResourcePageProps) =>
                   href={link.href}
                   className={`shrink-0 rounded-full px-4 py-2 text-[14px] font-semibold transition-colors ${
                     active
-                      ? "bg-[#6632d6] text-white"
-                      : "bg-white text-[#353535] hover:text-[#6632d6]"
+                      ? "bg-[#FFF0E8] text-[#002D42] ring-1 ring-[#FF6B35]/40"
+                      : "bg-white text-[#555555] hover:text-[#002D42]"
                   }`}
                 >
                   {link.label}
@@ -64,11 +64,11 @@ const ResourcePage = ({ title, eyebrow, intro, children }: ResourcePageProps) =>
         </nav>
 
         <section className="px-4 py-12 md:px-8 md:py-16">
-          <div className="mx-auto max-w-[960px] space-y-8 text-[#353535]">{children}</div>
+          <div className="mx-auto max-w-[960px] space-y-8 text-[#555555]">{children}</div>
           <div className="mx-auto mt-12 max-w-[960px]">
             <Link
               href="/financing"
-              className="inline-flex h-12 items-center justify-center rounded-full border-2 border-[#6632d6] bg-[#6632d6] px-8 text-[16px] font-semibold text-white transition-opacity hover:opacity-90"
+              className="inline-flex h-12 items-center justify-center rounded-full bg-[#FF6B35] px-8 text-[16px] font-bold text-[#002D42] transition-colors hover:bg-[#002D42] hover:text-white"
             >
               Get Pre-Approved
             </Link>

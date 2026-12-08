@@ -95,8 +95,8 @@ export async function generateMetadata(
       images: resolvedImages,
     },
     icons: {
-      icon: "/favicon.jpg?v=2",
-      apple: "/favicon.jpg?v=2",
+      icon: "/favicon.png?v=4",
+      apple: "/apple-touch-icon.png?v=4",
     },
   };
 }

@@ -138,7 +138,7 @@ export default function ContactUs() {
                   </div>
                   <Link
                     href="tel:+1-(855)-647-8500"
-                    className="mt-1 block text-[16px] font-semibold text-[#121212] hover:text-[#ff385c] md:text-[18px]"
+                    className="mt-1 block text-[16px] font-semibold text-[#121212] hover:text-[#FF6B35] md:text-[18px]"
                   >
                     1-(855)-647-8500
                   </Link>
@@ -154,7 +154,7 @@ export default function ContactUs() {
                   </div>
                   <Link
                     href="mailto:sales@carmacredit.ca"
-                    className="mt-1 block text-[16px] font-semibold text-[#121212] hover:text-[#ff385c] md:text-[18px]"
+                    className="mt-1 block text-[16px] font-semibold text-[#121212] hover:text-[#FF6B35] md:text-[18px]"
                   >
                     sales@carmacredit.ca
                   </Link>
@@ -201,9 +201,9 @@ export default function ContactUs() {
                   className="flex flex-col items-center justify-start text-center lg:px-6 first:lg:pl-0 last:lg:pr-0"
                 >
                   {/* Icon Container */}
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full sm:h-12 sm:w-12 lg:h-16 lg:w-16 bg-[#ff385c]/20">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full sm:h-12 sm:w-12 lg:h-16 lg:w-16 bg-[#FF6B35]/20">
                     <div
-                      className="h-full w-full bg-[#ff385c]"
+                      className="h-full w-full bg-[#FF6B35]"
                       style={{
                         maskImage: `url(${perk.icon})`,
                         WebkitMaskImage: `url(${perk.icon})`,
@@ -219,7 +219,7 @@ export default function ContactUs() {
 
                   {/* Text Container with fixed height/flex alignment to match start lines */}
                   <div className="mt-2 flex h-10 sm:h-12 items-start justify-center">
-                    <p className="w-full max-w-[90px] text-[11px] font-medium leading-tight text-[#131b4d] sm:max-w-[135px] sm:text-sm lg:text-base lg:font-bold">
+                    <p className="w-full max-w-[90px] text-[11px] font-medium leading-tight text-[#002D42] sm:max-w-[135px] sm:text-sm lg:text-base lg:font-bold">
                       {perk.title}
                     </p>
                   </div>
@@ -269,7 +269,7 @@ export default function ContactUs() {
                 <div className="my-6">
                   <Link
                     href="/faq"
-                    className="text-[15px] font-bold text-[#ff385c] hover:underline inline-flex items-center gap-1"
+                    className="text-[15px] font-bold text-[#FF6B35] hover:underline inline-flex items-center gap-1"
                   >
                     View All FAQs &rarr;
                   </Link>

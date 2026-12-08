@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @config "../tailwind.config.ts";
 
@@ -9,23 +8,23 @@
 
 :root {
   /* Primary Colors */
-  --color-primary-green: #6632d6;
-  --color-primary-green-dark: #6632d6;
+  --color-primary-green: #FF6B35;
+  --color-primary-green-dark: #002D42;
   
   /* Neutral Colors */
   --color-neutral-white: #ffffff;
   
   /* Semantic Colors */
-  --color-slider-thumb: #6632d6;
-  --color-shadow-green: rgba(20, 81, 181, 0.2);
+  --color-slider-thumb: #FF6B35;
+  --color-shadow-green: rgba(0, 45, 66, 0.16);
   --color-shadow-dark: rgba(0, 0, 0, 0.08);
 
   
 }
 
-/* Driveway-style homepage typography (Poppins ≈ Circular) */
+/* Brand typography: Plus Jakarta Sans */
 .dw-font {
-  font-family: "Caveat, cursive, sans-serif", "Poppins", "Circular", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: var(--font-plus-jakarta), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 .finance-slider {

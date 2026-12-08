@@ -60,7 +60,7 @@ const GetInTouch = () => {
 ];
 
   return (
-    <section className="w-full text-white bg-[rgb(8,32,72)]">
+    <section className="w-full text-white bg-[#002D42]">
       <div className="mx-auto max-w-[1600px] px-4 py-10 md:px-10 md:py-12">
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_2fr] gap-10">
 

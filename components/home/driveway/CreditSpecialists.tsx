@@ -23,26 +23,26 @@ export default function CreditSpecialists() {
   ];
 
   return (
-    <section className="bg-[#FAF4F5] py-16 lg:py-20 px-8 md:px-8 lg:px-8 relative overflow-hidden">
+    <section className="bg-[#F3F3F3] py-16 lg:py-20 px-8 md:px-8 lg:px-8 relative overflow-hidden">
       <div className="mx-auto max-w-[1480px] px-0 sm:px-12 xl:px-16">
         {/* Header Content */}
         <div className="text-center relative mb-8">
-          <p className="text-base md:text-base font-semibold tracking-widest text-brand uppercase mb-2">
+          <p className="text-base md:text-base font-semibold tracking-widest text-[#FF6B35] uppercase mb-2">
             Meet The Team
           </p>
-          <h2 className="text-2xl md:text-4xl lg:text-4xl font-bold text-[#1A1A2E] tracking-tight">
+          <h2 className="text-2xl md:text-4xl lg:text-4xl font-bold text-[#002D42] tracking-tight">
             Your Auto Financing Specialists Are Here to Help.
           </h2>
 
           {/* Top Right Decorative Text & Underline */}
           {/* <div className="hidden lg:block absolute -right-8 top-0 text-right">
-            <p className="font-handwriting text-xl text-[#1A1A2E] italic transform rotate-3">
+            <p className="font-handwriting text-xl text-[#002D42] italic transform rotate-3">
               Real People.
             </p>
-            <p className="font-handwriting text-xl text-[#1A1A2E] italic transform rotate-3">
+            <p className="font-handwriting text-xl text-[#002D42] italic transform rotate-3">
               Real Support.
             </p>
-            <div className="w-24 h-1 bg-[#ff385c] rounded-full mt-1 ml-auto transform -rotate-2" />
+            <div className="w-24 h-1 bg-[#FF6B35] rounded-full mt-1 ml-auto transform -rotate-2" />
           </div> */}
         </div>
 
@@ -65,7 +65,7 @@ export default function CreditSpecialists() {
 
                 {/* Quote on the Right */}
                 <div className="max-w-[130px]">
-                  <p className="hidden lg:block font-handwriting text-base md:text-lg text-[#1A1A2E] italic leading-tight">
+                  <p className="hidden lg:block font-handwriting text-base md:text-lg text-[#002D42] italic leading-tight">
                     {person.quote}
                   </p>
                 </div>
@@ -73,10 +73,10 @@ export default function CreditSpecialists() {
 
               {/* Details */}
               <div className="w-full max-w-[380px] mt-4 text-left px-2">
-                <h3 className="text-xl font-bold text-[#1A1A2E]">
+                <h3 className="text-xl font-bold text-[#002D42]">
                   {person.name}
                 </h3>
-                <p className="text-base text-gray-600 font-medium">
+                <p className="text-base text-[#555555] font-medium">
                   {person.role}
                 </p>
               </div>

@@ -7,12 +7,19 @@ import { getAppConfig, getSafeDealershipConfig, getSafeSchemaOrgConfig } from "@
 import { generateMetadata as generateMetadataHelper } from "@/lib/metadataHelper";
 import { CSS_VARIABLES } from "@/lib/colors";
 import { headers } from "next/headers";
-import { Kalam } from "next/font/google";
+import { Kalam, Plus_Jakarta_Sans } from "next/font/google";
 
 const kalam = Kalam({
   subsets: ["latin"],
   weight: ["400", "700"],
   variable: "--font-kalam",
+  display: "swap",
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-plus-jakarta",
   display: "swap",
 });
 
@@ -69,12 +76,12 @@ export default async function RootLayout({
   return (
     <html
       lang="en"
-      className={`h-full antialiased ${kalam.variable}`}
+      className={`h-full antialiased ${kalam.variable} ${plusJakartaSans.variable}`}
       style={CSS_VARIABLES as React.CSSProperties}
     >
       <head>
-        <link rel="icon" href="/favicon.jpg?v=2" type="image/jpeg" />
-        <link rel="apple-touch-icon" href="/favicon.jpg?v=2" />
+        <link rel="icon" href="/favicon.png?v=4" type="image/png" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4" />
         {/* Load form validation script before any interactive content */}
         <ScriptLoader />
         <script
@@ -82,7 +89,7 @@ export default async function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaOrgData) }}
         />
       </head>
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col font-sans text-[#555555] bg-white">
         <Providers config={appConfig}>{children}</Providers>
         <SpeedInsights />
       </body>
