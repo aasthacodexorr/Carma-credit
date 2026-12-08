@@ -39,8 +39,8 @@ export default function FaqAccordion({
             key={`${questionText}-${index}`}
             className={`group overflow-hidden rounded-2xl border transition-all duration-300 ${
               isOpen
-                ? "border-[#6632d6]/35 bg-white shadow-[0_8px_28px_rgba(20,81,181,0.08)]"
-                : "border-zinc-200/90 bg-[#f7f8f8] hover:border-zinc-300 hover:bg-white"
+                ? "border-[#FF6B35]/40 bg-[#FFF0E8]/40 shadow-[0_8px_28px_rgba(0,45,66,0.06)]"
+                : "border-zinc-200/90 bg-[#F3F3F3] hover:border-zinc-300 hover:bg-white"
             }`}
           >
             <button
@@ -53,7 +53,7 @@ export default function FaqAccordion({
             >
               <span
                 className={`min-w-0 flex-1 text-[16px] font-semibold leading-snug transition-colors duration-300 sm:text-[17px] md:text-[19px] ${
-                  isOpen ? "text-zinc-900" : "text-zinc-600 group-hover:text-zinc-800"
+                  isOpen ? "text-[#002D42]" : "text-[#002D42]/80 group-hover:text-[#002D42]"
                 }`}
               >
                 {questionText}
@@ -62,8 +62,8 @@ export default function FaqAccordion({
               <span
                 className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-all duration-300 sm:mt-0 sm:h-9 sm:w-9 ${
                   isOpen
-                    ? "bg-[#6632d6] text-white"
-                    : "bg-white text-zinc-500 ring-1 ring-zinc-200 group-hover:text-[#6632d6] group-hover:ring-[#6632d6]/30"
+                    ? "bg-[#FF6B35] text-[#002D42]"
+                    : "bg-white text-[#555555] ring-1 ring-zinc-200 group-hover:text-[#FF6B35] group-hover:ring-[#FF6B35]/40"
                 }`}
               >
                 <ChevronDown
@@ -84,8 +84,8 @@ export default function FaqAccordion({
               }`}
             >
               <div className="overflow-hidden">
-                <div className="border-t border-[#6632d6]/15 px-4 pb-5 pt-0 sm:px-5 md:px-6">
-                  <div className="pt-4 text-[15px] leading-relaxed text-zinc-600 sm:text-[16px] md:leading-[1.7]">
+                <div className="border-t border-[#FF6B35]/20 px-4 pb-5 pt-0 sm:px-5 md:px-6">
+                  <div className="pt-4 text-[15px] leading-relaxed text-[#555555] sm:text-[16px] md:leading-[1.7]">
                     {answerText}
                   </div>
                 </div>

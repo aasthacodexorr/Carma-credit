@@ -16,17 +16,17 @@ export default function WhatDoINeedPage() {
       icon: (
         /* Driver's License Card Icon */
         <svg className="w-9 h-9" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect x="3" y="6" width="26" height="20" rx="3.5" fill="#ff385c" />
-          <rect x="5.5" y="9.5" width="21" height="2.2" rx="1" fill="#fae2ef" />
-          <circle cx="10" cy="17" r="2.2" fill="#fae2ef" />
+          <rect x="3" y="6" width="26" height="20" rx="3.5" fill="#FF6B35" />
+          <rect x="5.5" y="9.5" width="21" height="2.2" rx="1" fill="#FFF0E8" />
+          <circle cx="10" cy="17" r="2.2" fill="#FFF0E8" />
           <path
             d="M6.5 22.8C6.5 20.6 8 19.8 10 19.8C12 19.8 13.5 20.6 13.5 22.8"
-            stroke="#fae2ef"
+            stroke="#FFF0E8"
             strokeWidth="1.6"
             strokeLinecap="round"
           />
-          <rect x="16.5" y="16" width="9" height="2" rx="1" fill="#fae2ef" />
-          <rect x="16.5" y="20" width="6" height="2" rx="1" fill="#fae2ef" />
+          <rect x="16.5" y="16" width="9" height="2" rx="1" fill="#FFF0E8" />
+          <rect x="16.5" y="20" width="6" height="2" rx="1" fill="#FFF0E8" />
         </svg>
       ),
     },
@@ -39,14 +39,14 @@ export default function WhatDoINeedPage() {
         <svg className="w-9 h-9" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <path
             d="M12 9V6.5C12 5.67 12.67 5 13.5 5H18.5C19.33 5 20 5.67 20 6.5V9"
-            stroke="#ff385c"
+            stroke="#FF6B35"
             strokeWidth="2.5"
             strokeLinecap="round"
           />
-          <rect x="4" y="9" width="24" height="18" rx="3.5" fill="#ff385c" />
+          <rect x="4" y="9" width="24" height="18" rx="3.5" fill="#FF6B35" />
           <path
             d="M16 20.5L13.2 17.5C12.3 16.5 12.3 15 13.4 14.1C14.3 13.3 15.6 13.5 16 14.3C16.4 13.5 17.7 13.3 18.6 14.1C19.7 15 19.7 16.5 18.8 17.5L16 20.5Z"
-            fill="#fae2ef"
+            fill="#FFF0E8"
           />
         </svg>
       ),
@@ -58,12 +58,12 @@ export default function WhatDoINeedPage() {
       icon: (
         /* Classical Bank / Professional Building Facade */
         <svg className="w-9 h-9" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <path d="M16 5L5 12H27L16 5Z" fill="#ff385c" />
-          <rect x="5" y="13" width="22" height="2.5" rx="0.5" fill="#ff385c" />
-          <rect x="7" y="16.5" width="4" height="8" rx="0.5" fill="#ff385c" />
-          <rect x="14" y="16.5" width="4" height="8" rx="0.5" fill="#ff385c" />
-          <rect x="21" y="16.5" width="4" height="8" rx="0.5" fill="#ff385c" />
-          <rect x="4" y="25.5" width="24" height="2.5" rx="0.5" fill="#ff385c" />
+          <path d="M16 5L5 12H27L16 5Z" fill="#FF6B35" />
+          <rect x="5" y="13" width="22" height="2.5" rx="0.5" fill="#FF6B35" />
+          <rect x="7" y="16.5" width="4" height="8" rx="0.5" fill="#FF6B35" />
+          <rect x="14" y="16.5" width="4" height="8" rx="0.5" fill="#FF6B35" />
+          <rect x="21" y="16.5" width="4" height="8" rx="0.5" fill="#FF6B35" />
+          <rect x="4" y="25.5" width="24" height="2.5" rx="0.5" fill="#FF6B35" />
         </svg>
       ),
     },
@@ -74,12 +74,12 @@ export default function WhatDoINeedPage() {
       icon: (
         /* House Silhouette with Chimney and Doorway */
         <svg className="w-9 h-9" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect x="21" y="9" width="3" height="6" fill="#ff385c" />
+          <rect x="21" y="9" width="3" height="6" fill="#FF6B35" />
           <path
             d="M16 5L4 15.5H7.5V26.5C7.5 27.05 7.95 27.5 8.5 27.5H23.5C24.05 27.5 24.5 27.05 24.5 26.5V15.5H28L16 5Z"
-            fill="#ff385c"
+            fill="#FF6B35"
           />
-          <rect x="13.5" y="18" width="5" height="9.5" rx="1" fill="#fae2ef" />
+          <rect x="13.5" y="18" width="5" height="9.5" rx="1" fill="#FFF0E8" />
         </svg>
       ),
     },
@@ -92,11 +92,11 @@ export default function WhatDoINeedPage() {
         <svg className="w-9 h-9" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <path
             d="M16 4L26 8V15C26 21.6 21.8 27.5 16 29C10.2 27.5 6 21.6 6 15V8L16 4Z"
-            fill="#ff385c"
+            fill="#FF6B35"
           />
           <path
             d="M11 16L14 19L21 12"
-            stroke="#fae2ef"
+            stroke="#FFF0E8"
             strokeWidth="2.5"
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -113,12 +113,12 @@ export default function WhatDoINeedPage() {
         <svg className="w-9 h-9" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <path
             d="M7 5C7 3.9 7.9 3 9 3H19L25 9V27C25 28.1 24.1 29 23 29H9C7.9 29 7 28.1 7 27V5Z"
-            fill="#ff385c"
+            fill="#FF6B35"
           />
-          <path d="M19 3V8C19 8.55 19.45 9 20 9H25L19 3Z" fill="#fae2ef" />
-          <rect x="11" y="13" width="10" height="2" rx="1" fill="#fae2ef" />
-          <rect x="11" y="17" width="10" height="2" rx="1" fill="#fae2ef" />
-          <rect x="11" y="21" width="7" height="2" rx="1" fill="#fae2ef" />
+          <path d="M19 3V8C19 8.55 19.45 9 20 9H25L19 3Z" fill="#FFF0E8" />
+          <rect x="11" y="13" width="10" height="2" rx="1" fill="#FFF0E8" />
+          <rect x="11" y="17" width="10" height="2" rx="1" fill="#FFF0E8" />
+          <rect x="11" y="21" width="7" height="2" rx="1" fill="#FFF0E8" />
         </svg>
       ),
     },
@@ -126,11 +126,11 @@ export default function WhatDoINeedPage() {
   return (
     <>
       <Header />
-      <main className="w-full overflow-hidden bg-white text-[#131b4d]">
+      <main className="w-full overflow-hidden bg-white text-[#002D42]">
         {/* ========================================================================= */}
         {/* SECTION 1: HERO (Single Full-Width Continuous Banner like About Us page) */}
         {/* ========================================================================= */}
-        <section className="relative w-full overflow-hidden bg-[#fff7fb] min-h-[580px] lg:min-h-[540px] xl:min-h-[580px] flex flex-col lg:flex-row items-center">
+        <section className="relative w-full overflow-hidden bg-[#FFFFFF] min-h-[580px] lg:min-h-[540px] xl:min-h-[580px] flex flex-col lg:flex-row items-center">
           {/* RIGHT SIDE: Large Flat Lay Image starting right next to the text and extending to the right edge */}
           <div className="absolute hidden lg:block inset-y-0 right-0 w-full lg:w-[60%] xl:w-[58%] overflow-hidden pointer-events-none opacity-80 lg:opacity-100">
             {/* Inner image with CSS mask providing immediate soft fade right beside the text */}
@@ -160,7 +160,7 @@ export default function WhatDoINeedPage() {
               className="absolute inset-0 pointer-events-none"
               style={{
                 background:
-                  "linear-gradient(to right, #fff7fb 0%, rgba(255, 247, 251, 0.9) 5%, rgba(255, 247, 251, 0.55) 12%, rgba(255, 247, 251, 0.18) 22%, transparent 34%)",
+                  "linear-gradient(to right, #FFFFFF 0%, rgba(255, 255, 255, 0.9) 5%, rgba(255, 255, 255, 0.55) 12%, rgba(255, 255, 255, 0.18) 22%, transparent 34%)",
               }}
               aria-hidden="true"
             />
@@ -189,22 +189,22 @@ export default function WhatDoINeedPage() {
               </span>
 
               <h1 className="text-3xl sm:text-4xl lg:text-[46px] xl:text-[50px] font-extrabold tracking-tight leading-[1.12] mb-5">
-                <span className=" text-[#131b4d] block">Get Prepared.</span>
-                <span className="text-[#ff385c] block">Get Approved.</span>
+                <span className=" text-[#002D42] block">Get Prepared.</span>
+                <span className="text-[#FF6B35] block">Get Approved.</span>
               </h1>
 
-              <p className="text-[#4b5563] text-xl lg:text-base lg:text-lg leading-[1.65] mb-8">
+              <p className="text-[#555555] text-xl lg:text-base lg:text-lg leading-[1.65] mb-8">
                 Having the right information ready helps us find the best auto financing options for
                 you — faster and easier.
               </p>
 
               {/* 3 Mini Feature Badges */}
-              <div className="flex flex-col lg:flex-row  flex-wrap items-start lg:items-center gap-y-4 lg:gap-4 sm:gap-6 pt-2  text-[#131b4d]">
+              <div className="flex flex-col lg:flex-row  flex-wrap items-start lg:items-center gap-y-4 lg:gap-4 sm:gap-6 pt-2  text-[#002D42]">
                 {/* Badge 1: Faster approvals */}
                 <div className="flex items-center gap-2">
                   <div className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0">
                     <svg
-                      className="w-7 h-7 text-[#ff385c]"
+                      className="w-7 h-7 text-[#FF6B35]"
                       viewBox="0 0 24 24"
                       fill="none"
                       stroke="currentColor"
@@ -219,13 +219,13 @@ export default function WhatDoINeedPage() {
                       />
                     </svg>
                   </div>
-                  <div className="flex lg:flex-co gap-2 lg:gap-0 text-base sm:text-[18px]  text-xl lg:text-base text-[#131b4d] leading-tight">
+                  <div className="flex lg:flex-co gap-2 lg:gap-0 text-base sm:text-[18px]  text-xl lg:text-base text-[#002D42] leading-tight">
                     <span>Faster approvals</span>
                   </div>
                 </div>
 
                 {/* Subtle Divider */}
-                <div className="hidden lg:block sm:block w-px h-8 bg-[#e8d5e0]" aria-hidden="true" />
+                <div className="hidden lg:block sm:block w-px h-8 bg-[#e5e7eb]" aria-hidden="true" />
 
                 {/* Badge 2: A smoother process */}
                 <div className="flex items-center gap-2">
@@ -238,7 +238,7 @@ export default function WhatDoINeedPage() {
                     >
                       <path
                         d="M12 2L4 5.5V11.5C4 16.5 7.4 21.2 12 22.5C16.6 21.2 20 16.5 20 11.5V5.5L12 2Z"
-                        fill="#ff385c"
+                        fill="#FF6B35"
                       />
                       <path
                         d="M8.5 12L10.8 14.5L15.5 9.5"
@@ -249,19 +249,19 @@ export default function WhatDoINeedPage() {
                       />
                     </svg>
                   </div>
-                  <div className="flex lg:flex-col gap-2 lg:gap-0 text-base sm:text-[18px]  text-xl lg:text-base text-[#131b4d] leading-tight">
+                  <div className="flex lg:flex-col gap-2 lg:gap-0 text-base sm:text-[18px]  text-xl lg:text-base text-[#002D42] leading-tight">
                     <span>A smoother process</span>
                   </div>
                 </div>
 
                 {/* Subtle Divider */}
-                <div className="hidden lg:block sm:block w-px h-8 bg-[#e8d5e0]" aria-hidden="true" />
+                <div className="hidden lg:block sm:block w-px h-8 bg-[#e5e7eb]" aria-hidden="true" />
 
                 {/* Badge 3: We're here to help */}
                 <div className="flex items-center gap-2">
                   <div className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0">
                     <svg
-                      className="w-7 h-7 text-[#ff385c]"
+                      className="w-7 h-7 text-[#FF6B35]"
                       viewBox="0 0 24 24"
                       fill="currentColor"
                       aria-hidden="true"
@@ -269,7 +269,7 @@ export default function WhatDoINeedPage() {
                       <path d="M12 12.5C13.8 12.5 15.2 11.1 15.2 9.3C15.2 7.5 13.8 6.1 12 6.1C10.2 6.1 8.8 7.5 8.8 9.3C8.8 11.1 10.2 12.5 12 12.5ZM12 14.5C9.5 14.5 4.5 15.8 4.5 18.3V20.5H19.5V18.3C19.5 15.8 14.5 14.5 12 14.5ZM19.2 12.5C20.6 12.5 21.7 11.4 21.7 10C21.7 8.6 20.6 7.5 19.2 7.5C17.8 7.5 16.7 8.6 16.7 10C16.7 11.4 17.8 12.5 19.2 12.5ZM21.2 14.5C20.6 14.5 19.8 14.6 18.8 14.9C19.8 15.8 20.5 16.9 20.5 18.3V20.5H23.5V18.3C23.5 16.2 19.8 14.5 21.2 14.5ZM4.8 12.5C6.2 12.5 7.3 11.4 7.3 10C7.3 8.6 6.2 7.5 4.8 7.5C3.4 7.5 2.3 8.6 2.3 10C2.3 11.4 3.4 12.5 4.8 12.5ZM5.2 14.9C4.2 14.6 3.4 14.5 2.8 14.5C0.8 14.5 0.5 16.2 0.5 18.3V20.5H3.5V18.3C3.5 16.9 4.2 15.8 5.2 14.9Z" />
                     </svg>
                   </div>
-                  <div className="flex lg:flex-col gap-2 lg:gap-0 text-base sm:text-[18px] text-xl lg:text-base text-[#131b4d] leading-tight">
+                  <div className="flex lg:flex-col gap-2 lg:gap-0 text-base sm:text-[18px] text-xl lg:text-base text-[#002D42] leading-tight">
                     <span>We&apos;re here to help</span>
                   </div>
                 </div>
@@ -288,10 +288,10 @@ export default function WhatDoINeedPage() {
               <span className="text-[12px] sm:text-[18px] font-bold tracking-[0.2em] text-brand uppercase block mb-1">
                 The Essentials
               </span>
-              <h2 className="text-3xl sm:text-4xl lg:text-[36px] font-extrabold text-[#131b4d] tracking-tight leading-[1.15] mb-3 sm:mb-3">
+              <h2 className="text-3xl sm:text-4xl lg:text-[36px] font-extrabold text-[#002D42] tracking-tight leading-[1.15] mb-3 sm:mb-3">
                 What do you need to finance a vehicle?
               </h2>
-              <p className="text-[#4b5563] text-base sm:text-base leading-[1.65] max-w-2xl mx-auto">
+              <p className="text-[#555555] text-base sm:text-base leading-[1.65] max-w-2xl mx-auto">
                 Here&apos;s what you&apos;ll typically need to get started with your auto financing
                 application.
               </p>
@@ -302,15 +302,15 @@ export default function WhatDoINeedPage() {
               {essentials.map((item, idx) => (
                 <div
                   key={idx}
-                  className="rounded-2xl sm:rounded-3xl bg-[#fdf6fa] border border-[#f7deea]/80 p-8 sm:p-9 flex flex-col items-center text-center transition-all duration-200 hover:shadow-md hover:border-[#f0c8dc]"
+                  className="rounded-2xl sm:rounded-3xl bg-[#F3F3F3] border border-[#FFD6C4]/80 p-8 sm:p-9 flex flex-col items-center text-center transition-all duration-200 hover:shadow-md hover:border-[#FFD6C4]"
                 >
                   {/* Circular Icon Container */}
-                  <div className="w-16 h-16 rounded-full bg-[#fae2ef] flex items-center justify-center mb-5 shadow-xs">
+                  <div className="w-16 h-16 rounded-full bg-[#FFF0E8] flex items-center justify-center mb-5 shadow-xs">
                     {item.icon}
                   </div>
 
                   {/* Title */}
-                  <h3 className="text-lg sm:text-[19px] font-bold text-[#131b4d] mb-2.5">
+                  <h3 className="text-lg sm:text-[19px] font-bold text-[#002D42] mb-2.5">
                     {item.title}
                     {item.subtitle && (
                       <span className="text-base sm:text-[18px] font-normal text-slate-500">
@@ -320,7 +320,7 @@ export default function WhatDoINeedPage() {
                   </h3>
 
                   {/* Description */}
-                  <p className="text-[#4b5563] text-base sm:text-[13.5px] leading-[1.6] max-w-[270px]">
+                  <p className="text-[#555555] text-base sm:text-[13.5px] leading-[1.6] max-w-[270px]">
                     {item.description}
                   </p>
                 </div>
@@ -335,76 +335,76 @@ export default function WhatDoINeedPage() {
         <section className="relative w-full py-0 sm:py-16 lg:pb-20 lg:pt-0 bg-white">
           <div className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
             {/* Single Unified Light-Pink Card Container containing both Heading and 3 Columns */}
-            <div className="w-full rounded-2xl sm:rounded-3xl bg-[#fdf6fa] border border-[#f8dfea]/80 py-10 px-6 sm:py-14 sm:px-8 lg:py-16 lg:px-12">
+            <div className="w-full rounded-2xl sm:rounded-3xl bg-[#F3F3F3] border border-[#FFD6C4]/80 py-10 px-6 sm:py-14 sm:px-8 lg:py-16 lg:px-12">
               {/* Header INSIDE Card */}
               <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
                 <span className="text-[12px] sm:text-[18px] font-bold tracking-[0.2em] text-brand uppercase block mb-3">
                   Helpful Tips
                 </span>
-                <h2 className="text-2xl sm:text-3xl lg:text-[42px] font-extrabold text-[#131b4d] tracking-tight leading-[1.15]">
+                <h2 className="text-2xl sm:text-3xl lg:text-[42px] font-extrabold text-[#002D42] tracking-tight leading-[1.15]">
                   Make the Process Even Smoother
                 </h2>
               </div>
 
               {/* 3 Columns with Vertical Dividers */}
-              <div className="grid grid-cols-1 md:grid-cols-3 md:divide-y-0 md:divide-x divide-[#f2d2e1] gap-8 md:gap-0">
+              <div className="grid grid-cols-1 md:grid-cols-3 md:divide-y-0 md:divide-x divide-[#e5e7eb] gap-8 md:gap-0">
                 {/* Column 1: Have digital copies ready */}
                 <div className="flex flex-col items-center text-center px-4 sm:px-6 lg:px-8">
-                  <div className="w-16 h-16 rounded-full bg-[#fae2ef] flex items-center justify-center mb-5 shadow-xs">
+                  <div className="w-16 h-16 rounded-full bg-[#FFF0E8] flex items-center justify-center mb-5 shadow-xs">
                     {/* Telephone Handset Icon */}
-                    <svg className="w-8 h-8 text-[#ff385c]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <svg className="w-8 h-8 text-[#FF6B35]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                       <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-2.2 2.2a15.05 15.05 0 01-6.59-6.59l2.2-2.21a.96.96 0 00.25-1A11.36 11.36 0 018.5 3.99c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1-.01-.11-.02-.11-.02-.11z" />
                     </svg>
                   </div>
-                  <h3 className="text-lg sm:text-[19px] font-bold text-[#131b4d] mb-2">
+                  <h3 className="text-lg sm:text-[19px] font-bold text-[#002D42] mb-2">
                     Have digital copies ready
                   </h3>
-                  <p className="text-[#4b5563] text-base sm:text-[13.5px] leading-[1.6] max-w-[240px]">
+                  <p className="text-[#555555] text-base sm:text-[13.5px] leading-[1.6] max-w-[240px]">
                     Photos or PDFs work great and save time.
                   </p>
                 </div>
 
                 {/* Column 2: Make sure information is up to date */}
                 <div className="flex flex-col items-center text-center px-4 sm:px-6 lg:px-8 pt-8 md:pt-0">
-                  <div className="w-16 h-16 rounded-full bg-[#fae2ef] flex items-center justify-center mb-5 shadow-xs">
+                  <div className="w-16 h-16 rounded-full bg-[#FFF0E8] flex items-center justify-center mb-5 shadow-xs">
                     {/* Document with Lines Icon */}
                     <svg className="w-8 h-8" viewBox="0 0 32 32" fill="none" aria-hidden="true">
                       <path
                         d="M7 5C7 3.9 7.9 3 9 3H19L25 9V27C25 28.1 24.1 29 23 29H9C7.9 29 7 28.1 7 27V5Z"
-                        fill="#ff385c"
+                        fill="#FF6B35"
                       />
-                      <path d="M19 3V8C19 8.55 19.45 9 20 9H25L19 3Z" fill="#fae2ef" />
-                      <rect x="11" y="13" width="10" height="2" rx="1" fill="#fae2ef" />
-                      <rect x="11" y="17" width="10" height="2" rx="1" fill="#fae2ef" />
-                      <rect x="11" y="21" width="7" height="2" rx="1" fill="#fae2ef" />
+                      <path d="M19 3V8C19 8.55 19.45 9 20 9H25L19 3Z" fill="#FFF0E8" />
+                      <rect x="11" y="13" width="10" height="2" rx="1" fill="#FFF0E8" />
+                      <rect x="11" y="17" width="10" height="2" rx="1" fill="#FFF0E8" />
+                      <rect x="11" y="21" width="7" height="2" rx="1" fill="#FFF0E8" />
                     </svg>
                   </div>
-                  <h3 className="text-lg sm:text-[19px] font-bold text-[#131b4d] mb-2">
+                  <h3 className="text-lg sm:text-[19px] font-bold text-[#002D42] mb-2">
                     Make sure information is up to date
                   </h3>
-                  <p className="text-[#4b5563] text-base sm:text-[13.5px] leading-[1.6] max-w-[240px]">
+                  <p className="text-[#555555] text-base sm:text-[13.5px] leading-[1.6] max-w-[240px]">
                     Current documents help us get you the best options.
                   </p>
                 </div>
 
                 {/* Column 3: Not sure about something? */}
                 <div className="flex flex-col items-center text-center px-4 sm:px-6 lg:px-8 pt-8 md:pt-0">
-                  <div className="w-16 h-16 rounded-full bg-[#fae2ef] flex items-center justify-center mb-5 shadow-xs">
+                  <div className="w-16 h-16 rounded-full bg-[#FFF0E8] flex items-center justify-center mb-5 shadow-xs">
                     {/* Chat / Speech Bubble with 3 Dots Icon */}
                     <svg className="w-8 h-8" viewBox="0 0 32 32" fill="none" aria-hidden="true">
                       <path
                         d="M16 5C9.9 5 5 9.5 5 15C5 17.6 6.1 19.9 8 21.6L6.5 26.5C6.3 27 6.8 27.5 7.3 27.2L12.7 24.5C13.7 24.8 14.8 25 16 25C22.1 25 27 20.5 27 15C27 9.5 22.1 5 16 5Z"
-                        fill="#ff385c"
+                        fill="#FF6B35"
                       />
-                      <circle cx="11.5" cy="15" r="1.5" fill="#fae2ef" />
-                      <circle cx="16" cy="15" r="1.5" fill="#fae2ef" />
-                      <circle cx="20.5" cy="15" r="1.5" fill="#fae2ef" />
+                      <circle cx="11.5" cy="15" r="1.5" fill="#FFF0E8" />
+                      <circle cx="16" cy="15" r="1.5" fill="#FFF0E8" />
+                      <circle cx="20.5" cy="15" r="1.5" fill="#FFF0E8" />
                     </svg>
                   </div>
-                  <h3 className="text-lg sm:text-[19px] font-bold text-[#131b4d] mb-2">
+                  <h3 className="text-lg sm:text-[19px] font-bold text-[#002D42] mb-2">
                     Not sure about something?
                   </h3>
-                  <p className="text-[#4b5563] text-base sm:text-[13.5px] leading-[1.6] max-w-[240px]">
+                  <p className="text-[#555555] text-base sm:text-[13.5px] leading-[1.6] max-w-[240px]">
                     No problem. Our team will guide you through it.
                   </p>
                 </div>
@@ -440,11 +440,11 @@ export default function WhatDoINeedPage() {
                   You&apos;re Not Alone
                 </span>
 
-                <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#131b4d] tracking-tight leading-[1.15] mb-4 sm:mb-5">
+                <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#002D42] tracking-tight leading-[1.15] mb-4 sm:mb-5">
                   We&apos;re Here to Help
                 </h2>
 
-                <div className="space-y-3 text-[#4b5563] text-base sm:text-[15px] leading-[1.65] mb-6 sm:mb-7 max-w-lg">
+                <div className="space-y-3 text-[#555555] text-base sm:text-[15px] leading-[1.65] mb-6 sm:mb-7 max-w-lg">
                   <p>
                     Every situation is different. If you&apos;re unsure about anything or don&apos;t have
                     a specific document, just reach out.
@@ -457,7 +457,7 @@ export default function WhatDoINeedPage() {
                 <div>
                   <a
                     href="/financing"
-                    className="inline-flex items-center justify-center gap-2 px-7 sm:px-8 py-3 rounded-full bg-[#ff385c] hover:bg-brand active:bg-[#8e145a] text-white font-semibold text-[14px] sm:text-[15px] transition-colors duration-150 shadow-sm"
+                    className="inline-flex items-center justify-center gap-2 px-7 sm:px-8 py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold text-[14px] sm:text-[15px] transition-colors duration-150 shadow-sm"
                   >
                     <span>Talk to an Auto Financing Specialist</span>
                     <span className="text-base leading-none">→</span>
@@ -471,7 +471,7 @@ export default function WhatDoINeedPage() {
         {/* ========================================================================= */}
         {/* SECTION 5: READY TO GET STARTED? (Dark Sunset Highway CTA Banner) */}
         {/* ========================================================================= */}
-        <section className="relative w-full overflow-hidden bg-[#080b18] py-10 sm:py-12 lg:py-14">
+        <section className="relative w-full overflow-hidden bg-[#002D42] py-10 sm:py-12 lg:py-14">
           {/* Background Image on Right Side */}
           <div className="absolute inset-y-0 right-0 w-full lg:w-[58%] overflow-hidden pointer-events-none opacity-85 lg:opacity-100">
             <Image
@@ -485,7 +485,7 @@ export default function WhatDoINeedPage() {
 
             {/* Smooth gradient blend into the dark left side */}
             <div
-              className="absolute inset-0 bg-gradient-to-r from-[#080b18] via-[#080b18]/60 to-transparent"
+              className="absolute inset-0 bg-gradient-to-r from-[#002D42] via-[#002D42]/60 to-transparent"
               aria-hidden="true"
             />
 
@@ -496,7 +496,7 @@ export default function WhatDoINeedPage() {
                 Brighter<br />
                 Tomorrows.
               </p>
-              <div className="w-32 h-[3px] bg-[#ff385c] mt-2 ml-auto rounded-full" />
+              <div className="w-32 h-[3px] bg-[#FF6B35] mt-2 ml-auto rounded-full" />
             </div>
           </div>
 
@@ -518,7 +518,7 @@ export default function WhatDoINeedPage() {
               <div>
                 <a
                   href="/financing"
-                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#ff385c] hover:bg-brand active:bg-[#8e145a] text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
+                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
                 >
                   <span>Start My Auto Financing Quiz</span>
                   <span className="text-base leading-none">→</span>

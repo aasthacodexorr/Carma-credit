@@ -200,7 +200,7 @@ const ProtectionPlans = () => {
                 <motion.div
                   variants={itemVariants}
                   key={label}
-                  className="flex items-center gap-3 rounded-full px-5 py-4 w-full sm:w-80 shadow-[0_2px_18px_rgba(0,0,0,0.1)] bg-[#e6f4ff]"
+                  className="flex items-center gap-3 rounded-full px-5 py-4 w-full sm:w-80 shadow-[0_2px_18px_rgba(0,0,0,0.1)] bg-[#FFF0E8]"
                 >
                   <Check className="h-6 w-6 text-brand-green shrink-0" strokeWidth={2} />
                   <span className="text-base font-medium text-neutral-800">{label}</span>
@@ -229,7 +229,7 @@ const ProtectionPlans = () => {
       </section>
 
       {/* Section 2: We stand behind our cars */}
-      <section className="w-full border-t border-neutral-100/60 py-14 md:py-20 xl:mt-20 mt-7 bg-[#e6f4ff]">
+      <section className="w-full border-t border-neutral-100/60 py-14 md:py-20 xl:mt-20 mt-7 bg-[#FFF0E8]">
         <div className="mx-auto xl:max-w-[1240px] px-5 md:px-1 flex flex-col items-center text-center">
 
           <motion.h2
@@ -347,7 +347,7 @@ const ProtectionPlans = () => {
               Gap Coverage
             </h2>
             <div className="mt-2">
-              <span className="inline-block text-base px-8 py-3 rounded-full uppercase tracking-wider bg-[#e6f4ff] shadow-[0_2px_18px_rgba(0,0,0,0.05)]">
+              <span className="inline-block text-base px-8 py-3 rounded-full uppercase tracking-wider bg-[#FFF0E8] shadow-[0_2px_18px_rgba(0,0,0,0.05)]">
                 Optional
               </span>
             </div>

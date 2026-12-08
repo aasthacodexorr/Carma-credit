@@ -12,7 +12,7 @@ export default function ThankYouPage() {
   return (
     <>
       <Header />
-      <main className="w-full bg-white overflow-hidden text-[#102a5c]">
+      <main className="w-full bg-white overflow-hidden text-[#002D42]">
         {/* ========================================================================= */}
         {/* SECTION 1: HERO (Two-Column with Smooth Sunset Image Fade & 4-Step Process) */}
         {/* ========================================================================= */}
@@ -52,7 +52,7 @@ export default function ThankYouPage() {
 
             {/* Handwritten Decorative Text inside the image sky portion */}
             <div className="absolute top-4 lg:top-7 left-4 lg:left-8 transform -rotate-[7deg] pointer-events-none z-10 select-none">
-              <span className="font-script text-[#102a5c] text-3xl sm:text-[32px] lg:text-[36px] font-bold leading-[1.08] block tracking-normal">
+              <span className="font-script text-[#002D42] text-3xl sm:text-[32px] lg:text-[36px] font-bold leading-[1.08] block tracking-normal">
                 Same Roads.
                 <br />
                 Brighter
@@ -61,14 +61,14 @@ export default function ThankYouPage() {
               </span>
 
               <svg
-                className="w-28 sm:w-32 lg:w-36 h-3 text-[#ff385c] mt-0.5"
+                className="w-28 sm:w-32 lg:w-36 h-3 text-[#FF6B35] mt-0.5"
                 viewBox="0 0 140 12"
                 fill="none"
                 aria-hidden="true"
               >
                 <path
                   d="M3 6.5C35 4 85 4.5 137 7.5"
-                  stroke="#ff385c"
+                  stroke="#FF6B35"
                   strokeWidth="3.2"
                   strokeLinecap="round"
                 />
@@ -92,11 +92,11 @@ export default function ThankYouPage() {
                 </span>
 
                 <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] mb-4 sm:mb-5">
-                  <span className="text-[#102a5c]">You’re </span>
-                  <span className="text-[#ff385c]">All Set!</span>
+                  <span className="text-[#002D42]">You’re </span>
+                  <span className="text-[#FF6B35]">All Set!</span>
                 </h1>
 
-                <p className="text-[#102a5c] text-[17px] sm:text-[19px] leading-[1.42] font-normal mb-6 max-w-[540px]">
+                <p className="text-[#002D42] text-[17px] sm:text-[19px] leading-[1.42] font-normal mb-6 max-w-[540px]">
                   We’ve received your information and our team will be in touch soon
                   to discuss your auto financing options.
                 </p>
@@ -123,11 +123,11 @@ export default function ThankYouPage() {
               </span>
 
               <h1 className="text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight leading-[1.08] mb-4 sm:mb-5">
-                <span className="text-[#102a5c]">You’re </span>
-                <span className="text-[#ff385c]">All Set!</span>
+                <span className="text-[#002D42]">You’re </span>
+                <span className="text-[#FF6B35]">All Set!</span>
               </h1>
 
-              <p className="text-[#102a5c] text-[17px] sm:text-[19px] leading-[1.42] font-normal mb-8 sm:mb-10 max-w-[540px]">
+              <p className="text-[#002D42] text-[17px] sm:text-[19px] leading-[1.42] font-normal mb-8 sm:mb-10 max-w-[540px]">
                 We’ve received your information and our team will be in touch soon
                 to discuss your auto financing options.
               </p>
@@ -138,7 +138,7 @@ export default function ThankYouPage() {
 
               {/* Horizontal Connector Line (Desktop/Tablet) */}
               <div
-                className="hidden sm:block absolute top-[30px] left-[10%] right-[10%] h-[1.5px] bg-[#f5c7df] z-0"
+                className="hidden sm:block absolute top-[30px] left-[10%] right-[10%] h-[1.5px] bg-[#FFD6C4] z-0"
                 aria-hidden="true"
               />
 
@@ -147,7 +147,7 @@ export default function ThankYouPage() {
                 {/* Step 1 */}
                 <div className="flex flex-col items-center text-center">
                   <div className="relative mb-3">
-                    <div className="w-[60px] h-[60px] rounded-full bg-[#fceaf5] flex items-center justify-center text-[#ff385c] shadow-xs">
+                    <div className="w-[60px] h-[60px] rounded-full bg-[#FFF0E8] flex items-center justify-center text-[#FF6B35] shadow-xs">
                       <svg
                         className="w-7 h-7"
                         viewBox="0 0 24 24"
@@ -158,7 +158,7 @@ export default function ThankYouPage() {
                       </svg>
                     </div>
 
-                    <div className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-[#ff385c] text-white flex items-center justify-center ring-2 ring-white shadow-xs">
+                    <div className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-[#FF6B35] text-white flex items-center justify-center ring-2 ring-white shadow-xs">
                       <svg
                         className="w-3 h-3 stroke-[3]"
                         fill="none"
@@ -174,11 +174,11 @@ export default function ThankYouPage() {
                     </div>
                   </div>
 
-                  <h3 className="text-[15px] sm:text-[16px] font-bold text-[#102a5c] mb-1.5">
+                  <h3 className="text-[15px] sm:text-[16px] font-bold text-[#002D42] mb-1.5">
                     1. Quiz Received
                   </h3>
 
-                  <p className="text-[13px] sm:text-[13.5px] text-[#4b5563] leading-[1.4] max-w-[160px]">
+                  <p className="text-[13px] sm:text-[13.5px] text-[#555555] leading-[1.4] max-w-[160px]">
                     Your information has been securely submitted to our team.
                   </p>
                 </div>
@@ -186,7 +186,7 @@ export default function ThankYouPage() {
                 {/* Step 2 */}
                 <div className="flex flex-col items-center text-center">
                   <div className="relative mb-3">
-                    <div className="w-[60px] h-[60px] rounded-full bg-[#fceaf5] flex items-center justify-center text-[#ff385c] shadow-xs">
+                    <div className="w-[60px] h-[60px] rounded-full bg-[#FFF0E8] flex items-center justify-center text-[#FF6B35] shadow-xs">
                       <svg
                         className="w-7 h-7"
                         viewBox="0 0 24 24"
@@ -197,7 +197,7 @@ export default function ThankYouPage() {
                       </svg>
                     </div>
 
-                    <div className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-[#ff385c] text-white flex items-center justify-center ring-2 ring-white shadow-xs">
+                    <div className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-[#FF6B35] text-white flex items-center justify-center ring-2 ring-white shadow-xs">
                       <svg
                         className="w-3 h-3 stroke-[3]"
                         fill="none"
@@ -213,11 +213,11 @@ export default function ThankYouPage() {
                     </div>
                   </div>
 
-                  <h3 className="text-[15px] sm:text-[16px] font-bold text-[#102a5c] mb-1.5">
+                  <h3 className="text-[15px] sm:text-[16px] font-bold text-[#002D42] mb-1.5">
                     2. We Review
                   </h3>
 
-                  <p className="text-[13px] sm:text-[13.5px] text-[#4b5563] leading-[1.4] max-w-[160px]">
+                  <p className="text-[13px] sm:text-[13.5px] text-[#555555] leading-[1.4] max-w-[160px]">
                     A Carma Credit specialist will review your details and look for the best options for you.
                   </p>
                 </div>
@@ -225,7 +225,7 @@ export default function ThankYouPage() {
                 {/* Step 3 */}
                 <div className="flex flex-col items-center text-center">
                   <div className="relative mb-3">
-                    <div className="w-[60px] h-[60px] rounded-full bg-[#fceaf5] flex items-center justify-center text-[#ff385c] shadow-xs">
+                    <div className="w-[60px] h-[60px] rounded-full bg-[#FFF0E8] flex items-center justify-center text-[#FF6B35] shadow-xs">
                       <svg
                         className="w-6 h-6 transform -rotate-12"
                         viewBox="0 0 24 24"
@@ -236,7 +236,7 @@ export default function ThankYouPage() {
                       </svg>
                     </div>
 
-                    <div className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-[#ff385c] text-white flex items-center justify-center ring-2 ring-white shadow-xs">
+                    <div className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-[#FF6B35] text-white flex items-center justify-center ring-2 ring-white shadow-xs">
                       <svg
                         className="w-3 h-3 stroke-[3]"
                         fill="none"
@@ -252,11 +252,11 @@ export default function ThankYouPage() {
                     </div>
                   </div>
 
-                  <h3 className="text-[15px] sm:text-[16px] font-bold text-[#102a5c] mb-1.5">
+                  <h3 className="text-[15px] sm:text-[16px] font-bold text-[#002D42] mb-1.5">
                     3. We’ll Contact You
                   </h3>
 
-                  <p className="text-[13px] sm:text-[13.5px] text-[#4b5563] leading-[1.4] max-w-[160px]">
+                  <p className="text-[13px] sm:text-[13.5px] text-[#555555] leading-[1.4] max-w-[160px]">
                     A member of our team will reach out, usually within 1 business hour, to discuss next steps.
                   </p>
                 </div>
@@ -264,7 +264,7 @@ export default function ThankYouPage() {
                 {/* Step 4 */}
                 <div className="flex flex-col items-center text-center">
                   <div className="relative mb-3">
-                    <div className="w-[60px] h-[60px] rounded-full bg-[#fceaf5] flex items-center justify-center text-[#ff385c] shadow-xs">
+                    <div className="w-[60px] h-[60px] rounded-full bg-[#FFF0E8] flex items-center justify-center text-[#FF6B35] shadow-xs">
                       <svg
                         className="w-7 h-7"
                         viewBox="0 0 24 24"
@@ -275,7 +275,7 @@ export default function ThankYouPage() {
                       </svg>
                     </div>
 
-                    <div className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-[#ff385c] text-white flex items-center justify-center ring-2 ring-white shadow-xs">
+                    <div className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-[#FF6B35] text-white flex items-center justify-center ring-2 ring-white shadow-xs">
                       <svg
                         className="w-3 h-3 stroke-[3]"
                         fill="none"
@@ -291,11 +291,11 @@ export default function ThankYouPage() {
                     </div>
                   </div>
 
-                  <h3 className="text-[15px] sm:text-[16px] font-bold text-[#102a5c] mb-1.5">
+                  <h3 className="text-[15px] sm:text-[16px] font-bold text-[#002D42] mb-1.5">
                     4. Let’s Get You Driving
                   </h3>
 
-                  <p className="text-[13px] sm:text-[13.5px] text-[#4b5563] leading-[1.4] max-w-[160px]">
+                  <p className="text-[13px] sm:text-[13.5px] text-[#555555] leading-[1.4] max-w-[160px]">
                     We’ll work with our lending partners to help you find the right vehicle and get you on the road.
                   </p>
                 </div>
@@ -304,9 +304,9 @@ export default function ThankYouPage() {
             </div>
 
             {/* ================= CONTACT NOTICE ================= */}
-            <div className="relative z-20 w-full translate-y-1/ rounded-2xl bg-[#fdf2f8] border border-[#f8dfea] px-5 sm:px-7 py-4 sm:py-5 flex flex-row items-start sm:items-center gap-4 sm:gap-5 shadow-[0_4px_16px_rgba(0,0,0,0.04)]">
+            <div className="relative z-20 w-full translate-y-1/ rounded-2xl bg-[#FFF0E8] border border-[#FFD6C4] px-5 sm:px-7 py-4 sm:py-5 flex flex-row items-start sm:items-center gap-4 sm:gap-5 shadow-[0_4px_16px_rgba(0,0,0,0.04)]">
 
-              <div className="w-8 h-8 lg:w-12 lg:h-12  rounded-xl sm:rounded-2xl bg-[#fad6eb] flex items-center justify-center text-[#ff385c] flex-shrink-0">
+              <div className="w-8 h-8 lg:w-12 lg:h-12  rounded-xl sm:rounded-2xl bg-[#FFF0E8] flex items-center justify-center text-[#FF6B35] flex-shrink-0">
                 <svg
                   className="w-6 h-6"
                   viewBox="0 0 24 24"
@@ -318,11 +318,11 @@ export default function ThankYouPage() {
               </div>
 
               <div className="flex flex-col">
-                <h2 className="text-[16px] sm:text-[18px] font-bold text-[#102a5c] leading-snug">
+                <h2 className="text-[16px] sm:text-[18px] font-bold text-[#002D42] leading-snug">
                   Keep an eye on your phone and email.
                 </h2>
 
-                <p className="text-[14px] sm:text-[15px] text-[#4b5563] mt-0.5 leading-relaxed">
+                <p className="text-[14px] sm:text-[15px] text-[#555555] mt-0.5 leading-relaxed">
                   You may receive a call, text or email from our team. Please check your junk folder just in case.
                 </p>
               </div>
@@ -339,30 +339,30 @@ export default function ThankYouPage() {
           {/* Section Header with Handwritten Decorative Note on Right */}
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
             <div>
-              <h2 className="text-2xl sm:text-3xl lg:text-[32px] font-extrabold text-[#102a5c] tracking-tight leading-tight">
+              <h2 className="text-2xl sm:text-3xl lg:text-[32px] font-extrabold text-[#002D42] tracking-tight leading-tight">
                 Meet the Team That May Be Contacting You
               </h2>
-              <p className="text-[16px] sm:text-[18px] text-[#4b5563] mt-1.5 font-normal">
+              <p className="text-[16px] sm:text-[18px] text-[#555555] mt-1.5 font-normal">
                 Real people. Real support. We’re here to help.
               </p>
             </div>
 
             {/* Decorative Handwritten Text on the Right */}
             <div className="hidden md:flex flex-col items-end transform -rotate-[5deg] select-none pointer-events-none pb-1 pr-2">
-              <span className="font-script text-[#102a5c] text-[25px] lg:text-[27px] font-bold leading-[1.05] text-right">
+              <span className="font-script text-[#002D42] text-[25px] lg:text-[27px] font-bold leading-[1.05] text-right">
                 We look forward
                 <br />
                 to speaking with you!
               </span>
               <svg
-                className="w-36 lg:w-40 h-3 text-[#ff385c] mt-0.5"
+                className="w-36 lg:w-40 h-3 text-[#FF6B35] mt-0.5"
                 viewBox="0 0 150 12"
                 fill="none"
                 aria-hidden="true"
               >
                 <path
                   d="M2 6.5C40 4 95 4.5 148 7"
-                  stroke="#ff385c"
+                  stroke="#FF6B35"
                   strokeWidth="3.2"
                   strokeLinecap="round"
                 />
@@ -381,10 +381,10 @@ export default function ThankYouPage() {
           <div className="w-full rounded-3xl bg-[#f4f6fb] p-6 sm:p-8 lg:py-10 lg:px-9 border border-[#e8ecf4]">
             {/* Header */}
             <div className="mb-6 sm:mb-8">
-              <h2 className="text-2xl sm:text-[28px] lg:text-[30px] font-extrabold text-[#102a5c] tracking-tight leading-tight">
+              <h2 className="text-2xl sm:text-[28px] lg:text-[30px] font-extrabold text-[#002D42] tracking-tight leading-tight">
                 Get Ready for the Next Step
               </h2>
-              <p className="text-[15px] sm:text-[17px] text-[#4b5563] mt-1.5 font-normal">
+              <p className="text-[15px] sm:text-[17px] text-[#555555] mt-1.5 font-normal">
                 While you wait, here are a few helpful resources:
               </p>
             </div>
@@ -394,10 +394,10 @@ export default function ThankYouPage() {
               {/* Card 1: What do you need to finance a vehicle?? */}
               <a
                 href="/what-do-i-need"
-                className="bg-white rounded-2xl p-4 sm:p-4.5 flex items-center justify-between border border-[#e5e9f2] shadow-[0_2px_6px_rgba(0,0,0,0.02)] hover:shadow-md hover:border-[#ff385c]/30 transition-all duration-200 group cursor-pointer min-h-[82px]"
+                className="bg-white rounded-2xl p-4 sm:p-4.5 flex items-center justify-between border border-[#e5e9f2] shadow-[0_2px_6px_rgba(0,0,0,0.02)] hover:shadow-md hover:border-[#FF6B35]/30 transition-all duration-200 group cursor-pointer min-h-[82px]"
               >
                 <div className="flex items-center min-w-0 pr-2">
-                  <div className="w-11 h-11 rounded-full bg-[#fceaf5] flex items-center justify-center text-[#ff385c] flex-shrink-0 mr-3">
+                  <div className="w-11 h-11 rounded-full bg-[#FFF0E8] flex items-center justify-center text-[#FF6B35] flex-shrink-0 mr-3">
                     {/* Document / File Icon */}
                     <svg
                       className="w-5 h-5"
@@ -409,7 +409,7 @@ export default function ThankYouPage() {
                     </svg>
                   </div>
                   <div className="flex flex-col min-w-0">
-                    <h3 className="text-[14.5px] sm:text-[15px] font-bold text-[#102a5c] group-hover:text-[#ff385c] transition-colors leading-tight truncate">
+                    <h3 className="text-[14.5px] sm:text-[15px] font-bold text-[#002D42] group-hover:text-[#FF6B35] transition-colors leading-tight truncate">
                       What do you need to finance a vehicle?
                     </h3>
                     <p className="text-[12px] sm:text-[12.5px] text-[#6b7280] mt-0.5 leading-tight truncate">
@@ -418,7 +418,7 @@ export default function ThankYouPage() {
                   </div>
                 </div>
                 <svg
-                  className="w-4 h-4 text-[#ff385c] flex-shrink-0 transform group-hover:translate-x-1 transition-transform"
+                  className="w-4 h-4 text-[#FF6B35] flex-shrink-0 transform group-hover:translate-x-1 transition-transform"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -432,10 +432,10 @@ export default function ThankYouPage() {
               {/* Card 2: Understanding Your Credit */}
               <a
                 href="/rebuild-your-credit"
-                className="bg-white rounded-2xl p-4 sm:p-4.5 flex items-center justify-between border border-[#e5e9f2] shadow-[0_2px_6px_rgba(0,0,0,0.02)] hover:shadow-md hover:border-[#ff385c]/30 transition-all duration-200 group cursor-pointer min-h-[82px]"
+                className="bg-white rounded-2xl p-4 sm:p-4.5 flex items-center justify-between border border-[#e5e9f2] shadow-[0_2px_6px_rgba(0,0,0,0.02)] hover:shadow-md hover:border-[#FF6B35]/30 transition-all duration-200 group cursor-pointer min-h-[82px]"
               >
                 <div className="flex items-center min-w-0 pr-2">
-                  <div className="w-11 h-11 rounded-full bg-[#fceaf5] flex items-center justify-center text-[#ff385c] flex-shrink-0 mr-3">
+                  <div className="w-11 h-11 rounded-full bg-[#FFF0E8] flex items-center justify-center text-[#FF6B35] flex-shrink-0 mr-3">
                     {/* Speedometer / Gauge Icon */}
                     <svg
                       className="w-5 h-5"
@@ -447,7 +447,7 @@ export default function ThankYouPage() {
                     </svg>
                   </div>
                   <div className="flex flex-col min-w-0">
-                    <h3 className="text-[14.5px] sm:text-[15px] font-bold text-[#102a5c] group-hover:text-[#ff385c] transition-colors leading-tight truncate">
+                    <h3 className="text-[14.5px] sm:text-[15px] font-bold text-[#002D42] group-hover:text-[#FF6B35] transition-colors leading-tight truncate">
                       Understanding Your Credit
                     </h3>
                     <p className="text-[12px] sm:text-[12.5px] text-[#6b7280] mt-0.5 leading-tight truncate">
@@ -456,7 +456,7 @@ export default function ThankYouPage() {
                   </div>
                 </div>
                 <svg
-                  className="w-4 h-4 text-[#ff385c] flex-shrink-0 transform group-hover:translate-x-1 transition-transform"
+                  className="w-4 h-4 text-[#FF6B35] flex-shrink-0 transform group-hover:translate-x-1 transition-transform"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -470,10 +470,10 @@ export default function ThankYouPage() {
               {/* Card 3: Preventing Auto Loan Fraud */}
               <a
                 href="/understanding-auto-financing"
-                className="bg-white rounded-2xl p-4 sm:p-4.5 flex items-center justify-between border border-[#e5e9f2] shadow-[0_2px_6px_rgba(0,0,0,0.02)] hover:shadow-md hover:border-[#ff385c]/30 transition-all duration-200 group cursor-pointer min-h-[82px]"
+                className="bg-white rounded-2xl p-4 sm:p-4.5 flex items-center justify-between border border-[#e5e9f2] shadow-[0_2px_6px_rgba(0,0,0,0.02)] hover:shadow-md hover:border-[#FF6B35]/30 transition-all duration-200 group cursor-pointer min-h-[82px]"
               >
                 <div className="flex items-center min-w-0 pr-2">
-                  <div className="w-11 h-11 rounded-full bg-[#fceaf5] flex items-center justify-center text-[#ff385c] flex-shrink-0 mr-3">
+                  <div className="w-11 h-11 rounded-full bg-[#FFF0E8] flex items-center justify-center text-[#FF6B35] flex-shrink-0 mr-3">
                     {/* Shield with Checkmark Icon */}
                     <svg
                       className="w-5 h-5"
@@ -485,7 +485,7 @@ export default function ThankYouPage() {
                     </svg>
                   </div>
                   <div className="flex flex-col min-w-0">
-                    <h3 className="text-[14.5px] sm:text-[15px] font-bold text-[#102a5c] group-hover:text-[#ff385c] transition-colors leading-tight truncate">
+                    <h3 className="text-[14.5px] sm:text-[15px] font-bold text-[#002D42] group-hover:text-[#FF6B35] transition-colors leading-tight truncate">
                       Preventing Auto Loan Fraud
                     </h3>
                     <p className="text-[12px] sm:text-[12.5px] text-[#6b7280] mt-0.5 leading-tight truncate">
@@ -494,7 +494,7 @@ export default function ThankYouPage() {
                   </div>
                 </div>
                 <svg
-                  className="w-4 h-4 text-[#ff385c] flex-shrink-0 transform group-hover:translate-x-1 transition-transform"
+                  className="w-4 h-4 text-[#FF6B35] flex-shrink-0 transform group-hover:translate-x-1 transition-transform"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"

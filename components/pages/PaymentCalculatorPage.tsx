@@ -17,9 +17,9 @@ import { Footer, Header } from '../layout';
 import Image from 'next/image';
 
 // ---- Brand tokens (match the reference design) ----------------------------
-const PINK = '#ff385c';
-const NAVY = '#1B2A4E';
-const PANEL_PINK = '#FCEEF4';
+const PINK = '#FF6B35';
+const NAVY = '#002D42';
+const PANEL_PINK = '#FFF0E8';
 const SECTION_GRAY = '#F4F5F7';
 
 const WRAPPER = 'max-w-[1480px] px-4 sm:px-12 xl:px-16 mx-auto';
@@ -147,7 +147,7 @@ export default function PaymentCalculator() {
             <Header />
             <div className="bg-white">
                 {/* ---------------- Hero ---------------- */}
-                <section className="relative w-full overflow-hidden bg-[#fff7fb] min-h-[420px] sm:min-h-[480px] lg:min-h-[540px] xl:min-h-[580px] flex flex-col lg:flex-row items-center py-12 lg:py-0">
+                <section className="relative w-full overflow-hidden bg-[#FFFFFF] min-h-[420px] sm:min-h-[480px] lg:min-h-[540px] xl:min-h-[580px] flex flex-col lg:flex-row items-center py-12 lg:py-0">
                     {/* RIGHT SIDE: Large Dealership Image */}
                     <div className="hidden lg:block  absolute inset-y-0 right-0 w-full lg:w-[60%] xl:w-[55%] overflow-hidden pointer-events-none opacity-20 lg:opacity-100">
                         <div
@@ -173,7 +173,7 @@ export default function PaymentCalculator() {
                             className="absolute inset-0 pointer-events-none bg-transparent"
                             style={{
                                 background:
-                                    "linear-gradient(to right, #fff7fb 0%, rgba(255, 247, 251, 0.9) 5%, rgba(255, 247, 251, 0.55) 12%, rgba(255, 247, 251, 0.18) 22%, transparent 34%)",
+                                    "linear-gradient(to right, #FFFFFF 0%, rgba(255, 255, 255, 0.9) 5%, rgba(255, 255, 255, 0.55) 12%, rgba(255, 255, 255, 0.18) 22%, transparent 34%)",
                             }}
                             aria-hidden="true"
                         />
@@ -187,7 +187,7 @@ export default function PaymentCalculator() {
                                 src="/images/PC1.png"
                                 alt="Carma Credit auto financing security documents on desk"
                                 fill
-                                className="block w-full h-full object-cover object-center"
+                                className="block w-full h-full object-cover object-left"
                                 priority
                                 unoptimized
                             />
@@ -445,7 +445,7 @@ export default function PaymentCalculator() {
                                 </h3>
                                 <p className="text-base mb-6 text-gray-600">per month</p>
 
-                                <div className="divide-y divide-pink-100 border-t border-pink-100">
+                                <div className="divide-y divide-orange-100 border-t border-orange-100">
                                     <Row label="Vehicle Price" value={formatCurrency(vehiclePrice)} />
                                     <Row
                                         label="Down Payment"
@@ -542,7 +542,7 @@ export default function PaymentCalculator() {
                 </section>
 
                 {/* ---------------- CTA ---------------- */}
-                <section className="relative w-full overflow-hidden bg-[#080b18] py-10 sm:py-12 lg:py-14">
+                <section className="relative w-full overflow-hidden bg-[#002D42] py-10 sm:py-12 lg:py-14">
                     <div className="absolute inset-y-0 right-0 w-full lg:w-[58%] overflow-hidden pointer-events-none opacity-40 lg:opacity-100">
                         <Image
                             src="/images/PC2.png"
@@ -553,7 +553,7 @@ export default function PaymentCalculator() {
                             unoptimized
                         />
                         <div
-                            className="absolute inset-0 bg-gradient-to-r from-[#080b18] via-[#080b18]/60 to-transparent"
+                            className="absolute inset-0 bg-gradient-to-r from-[#002D42] via-[#002D42]/60 to-transparent"
                             aria-hidden="true"
                         />
                     </div>
@@ -569,7 +569,7 @@ export default function PaymentCalculator() {
                             <div>
                                 <a
                                     href="/financing"
-                                    className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#ff385c] hover:bg-brand active:bg-[#8e145a] text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
+                                    className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
                                 >
                                     <span>Start My Auto Financing Quiz</span>
                                     <span className="text-base leading-none">→</span>
@@ -578,19 +578,19 @@ export default function PaymentCalculator() {
 
                             <div className="flex flex-col lg:flex-row flex-wrap items-start lg:items-center gap-y-3 gap-x-6 text-base text-white font-medium mt-6">
                                 <div className="flex items-center gap-2">
-                                    <div className="w-5 h-5 rounded-full bg-[#ff385c] flex items-center justify-center text-white shrink-0">
+                                    <div className="w-5 h-5 rounded-full bg-[#FF6B35] flex items-center justify-center text-white shrink-0">
                                         <Check className="w-3 h-3 stroke-[3]" />
                                     </div>
                                     <span>No judgment.</span>
                                 </div>
                                 <div className="flex items-center gap-2">
-                                    <div className="w-5 h-5 rounded-full bg-[#ff385c] flex items-center justify-center text-white shrink-0">
+                                    <div className="w-5 h-5 rounded-full bg-[#FF6B35] flex items-center justify-center text-white shrink-0">
                                         <Check className="w-3 h-3 stroke-[3]" />
                                     </div>
                                     <span>No obligation.</span>
                                 </div>
                                 <div className="flex items-center gap-2">
-                                    <div className="w-5 h-5 rounded-full bg-[#ff385c] flex items-center justify-center text-white shrink-0">
+                                    <div className="w-5 h-5 rounded-full bg-[#FF6B35] flex items-center justify-center text-white shrink-0">
                                         <Check className="w-3 h-3 stroke-[3]" />
                                     </div>
                                     <span>Automotive financing only</span>
