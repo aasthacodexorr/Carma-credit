@@ -15,64 +15,65 @@ export const COLORS = {
   // PRIMARY / BRAND COLORS
   // ═══════════════════════════════════════════════════════════════════════════
   primary: {
-    // Main brand accent - used for CTAs, buttons, and primary actions
-    green: '#6632d6',
-    greenLight: '#6632d6',
-    greenMedium: '#6632d6',
-    greenDark: '#6632d6',
-    green2: '#6632d6',
-    green3: '#6632d6',
-    greenAlt: '#6632d6',
-    greenAlpha: 'rgba(20, 81, 181, 0.65)',
+    // Signature Orange - primary buttons and accents
+    green: '#FF6B35',
+    greenLight: '#FFF0E8',
+    greenMedium: '#FF6B35',
+    // Deep Petrol Blue - headlines, typography, secondary buttons, footer
+    greenDark: '#002D42',
+    green2: '#FF6B35',
+    green3: '#002D42',
+    greenAlt: '#FF6B35',
+    greenAlpha: 'rgba(255, 107, 53, 0.25)',
   },
 
   // ═══════════════════════════════════════════════════════════════════════════
   // NEUTRAL / GRAY COLORS
   // ═══════════════════════════════════════════════════════════════════════════
   neutral: {
-    white: '#ffffff',         // Pure white
-    offWhite: '#f9f9f9',      // Header, light backgrounds
-    lightGray: '#efefef',     // Hover states, light backgrounds
-    lightGray2: '#f4f4f4',    // Trade-in card backgrounds
-    mediumGray: '#dadada',    // Borders, separators
-    mediumGray2: '#e2e2e2',   // Review borders
-    mediumGray3: '#8c8c8c',   // Secondary text
-    mediumDarkGray: '#5f5f5f', // Labels, badges
-    darkGray: '#222222',      // Tooltips, dark text
-    darkGray2: '#333333',     // Text color
-    darkGray3: '#444444',     // Text gray
-    darkGray4: '#666666',     // Trade-in text
-    charcoal: '#121319',      // Footer background
+    white: '#ffffff',          // Pure white
+    offWhite: '#F3F3F3',       // Alternate section backgrounds (Light Grey)
+    lightGray: '#F3F3F3',      // Light grey backgrounds
+    lightGray2: '#F3F3F3',     // Card / section backgrounds
+    mediumGray: '#dadada',     // Borders, separators
+    mediumGray2: '#e2e2e2',    // Review borders
+    mediumGray3: '#555555',    // Supporting copy
+    mediumDarkGray: '#555555', // Labels, badges
+    darkGray: '#002D42',       // Deep Petrol Blue headings
+    darkGray2: '#002D42',      // Deep Petrol Blue text
+    darkGray3: '#555555',      // Body Text Grey
+    darkGray4: '#555555',      // Supporting copy
+    charcoal: '#002D42',       // Footer background (Deep Petrol Blue)
   },
 
   // ═══════════════════════════════════════════════════════════════════════════
   // BACKGROUND COLORS
   // ═══════════════════════════════════════════════════════════════════════════
   background: {
-    primary: '#ffffff',       // Default white background
-    secondary: '#f9f9f9',     // Header, secondary backgrounds
-    light: '#efefef',         // Hover states
+    primary: '#ffffff',        // Pure White main background
+    secondary: '#F3F3F3',      // Light Grey alternate section background
+    light: '#F3F3F3',          // Hover / light surface
     
-    // Blue variants
-    heroBlue: '#c4eafa',       // Hero section background
-    lightBlue: '#eaf5ff',      // Vehicle info header, light backgrounds
-    prequalifyBlue: '#6632d626', // Pre-approve card backgrounds
-    reviewBlue: '#eaeff5',     // Reviews section background
+    // Brand surface variants (Clean white / light grey / soft peach)
+    heroBlue: '#FFFFFF',       // Hero section background (Pure White)
+    lightBlue: '#F3F3F3',      // Vehicle info header, light backgrounds
+    prequalifyBlue: '#FFF0E8', // Soft Peach selected states & subtle highlights
+    reviewBlue: '#F3F3F3',     // Reviews section background (Light Grey)
     
-    // Brand-tint gradient backgrounds
-    greenGradientStart: '#dff3fc',   // Trade-in gradient start
-    greenGradientMid: '#a8dff8',     // Trade-in gradient middle
-    greenGradientEnd: '#7ecff4',     // Trade-in gradient end
-    greenGradientBorder: '#b2e4f8',  // Trade-in border
-    greenCard: '#cdf0fb',            // Valuation card background
-    greenTrack: '#DCEAF1',           // Finance slider track
+    // Clean flat backgrounds (avoiding gradients per brand guidelines)
+    greenGradientStart: '#FFF0E8',
+    greenGradientMid: '#F3F3F3',
+    greenGradientEnd: '#F3F3F3',
+    greenGradientBorder: '#FFD6C4',
+    greenCard: '#FFF0E8',
+    greenTrack: '#E2E6E8',
     
     // Light backgrounds
-    lightBeige: '#faf9f8',            // Finance calculator section
+    lightBeige: '#F3F3F3',     // Finance calculator section
     
     // Dark backgrounds
-    darkBg: 'hsl(0 0% 7%)',    // Dark mode primary background
-    darkCard: 'hsl(0 0% 10%)', // Dark mode card background
+    darkBg: '#002D42',         // Deep Petrol Blue dark surface
+    darkCard: '#002233',       // Deep Petrol Blue card surface
   },
 
   // ═══════════════════════════════════════════════════════════════════════════
@@ -91,30 +92,30 @@ export const COLORS = {
   // ═══════════════════════════════════════════════════════════════════════════
   semantic: {
     // Success
-    success: '#6632d6',
-    successLight: '#6632d6',
+    success: '#FF6B35',
+    successLight: '#FFF0E8',
     
     // Error
     error: 'hsl(0 84.2% 60.2%)',
     errorDark: 'hsl(0 62.8% 30.6%)',
     
     // Info / Blue
-    info: '#005dff',
-    infoAlt: '#0090FF',
+    info: '#002D42',
+    infoAlt: '#002D42',
     
     // Warning
-    warning: '#FFA500',
+    warning: '#FF6B35',
   },
 
   // ═══════════════════════════════════════════════════════════════════════════
   // TEXT COLORS
   // ═══════════════════════════════════════════════════════════════════════════
   text: {
-    primary: '#000000',       // Main text
-    secondary: '#666666',     // Secondary text
-    light: '#999999',         // Light text
+    primary: '#002D42',       // Deep Petrol Blue headlines & primary text
+    secondary: '#555555',     // Body Text Grey supporting copy
+    light: '#767676',         // Light text
     white: '#ffffff',         // White text on dark backgrounds
-    muted: 'hsl(215.4 16.3% 46.9%)', // Muted text
+    muted: '#555555',         // Muted text
   },
 
   // ═══════════════════════════════════════════════════════════════════════════
@@ -122,33 +123,33 @@ export const COLORS = {
   // ═══════════════════════════════════════════════════════════════════════════
   special: {
     // Price display
-    price: '#6632d6',
+    price: '#002D42',
     
     // Rating / Stars
     star: 'hsl(45 100% 51%)',  // Gold/yellow for star ratings
     starAmber: '#fbbf24',      // Amber star color (Tailwind amber-400)
     
     // Avatar
-    avatar: 'hsl(270 60% 50%)', // Purple for review avatars
-    avatarPurple: '#512da8',   // Deep purple avatar background
+    avatar: '#002D42',         // Deep Petrol Blue for review avatars
+    avatarPurple: '#002D42',   // Deep Petrol Blue avatar background
     
     // Accents
-    accent: '#6632d6',
-    accentAlt: '#6632d6',
+    accent: '#FF6B35',
+    accentAlt: '#002D42',
     
     // Indicators
-    indicatorGreen: '#6632d6', // Slider dot indicator
+    indicatorGreen: '#FF6B35', // Slider dot indicator
     
     // Sold Overlay
     sold: '#5f5f5f',           // Sold ribbon background
     soldRed: '#dc2626',        // Sold badge red
     
     // Dark overlay
-    darkOverlay: '#2f413936',  // Dark semi-transparent overlay
+    darkOverlay: 'rgba(0, 45, 66, 0.25)',  // Dark semi-transparent overlay
     
     // Special highlights
-    highlightYellow: '#ffde5b', // Skip-the-dealership banner
-    inputText: '#999999',       // Input placeholder text
+    highlightYellow: '#FFF0E8', // Soft Peach highlight banner
+    inputText: '#555555',       // Input placeholder text
   },
 
   // ═══════════════════════════════════════════════════════════════════════════
@@ -157,43 +158,43 @@ export const COLORS = {
   component: {
     // Header
     header: {
-      background: '#fffdfdff',
-      navSeparator: 'rgba(181, 180, 180, 0.35)', // #b5b4b459
-      phoneText: '#6632d6',
+      background: '#ffffff',
+      navSeparator: 'rgba(0, 45, 66, 0.15)',
+      phoneText: '#002D42',
     },
     
     // Footer
     footer: {
-      background: 'rgb(8, 32, 72)',
+      background: '#002D42',
       text: '#ffffff',
     },
     
     // Buttons
     button: {
-      primary: '#6632d6',
-      primaryHover: '#6632d6',
-      border: '#6632d6',
-      secondary: '#ffffff',
-      secondaryBorder: 'rgba(20, 81, 181, 0.65)',
+      primary: '#FF6B35',
+      primaryHover: '#e85a26',
+      border: '#FF6B35',
+      secondary: '#002D42',
+      secondaryBorder: '#002D42',
     },
     
     // Cards
     card: {
       background: '#ffffff',
-      border: '#ddd',
-      hover: 'rgba(20, 81, 181, 0.1)',
+      border: '#e5e7eb',
+      hover: 'rgba(255, 240, 232, 0.6)',
     },
     
     // Accordion / FAQ
     accordion: {
-      header: '#6632d6',
-      checkmark: '#6632d6',
+      header: '#002D42',
+      checkmark: '#FF6B35',
       text: '#ffffff',
     },
     
     // Modals / Tooltips
     tooltip: {
-      background: '#222222',
+      background: '#002D42',
       text: '#ffffff',
     },
     
@@ -205,10 +206,10 @@ export const COLORS = {
       mediumHeavy: 'rgba(0, 0, 0, 0.12)',
       subtle: 'rgba(0, 0, 0, 0.01)',
       hover: 'rgba(0, 0, 0, 0.03)',
-      buttonPress: '0 4px 0 0 #6632d6',
-      lightBlue: 'rgba(244, 249, 252, 1.3)',
-      brandGreen: 'rgba(20, 81, 181, 0.2)',
-      brandGreenDark: 'rgba(20, 81, 181, 0.1)',
+      buttonPress: '0 4px 0 0 #002D42',
+      lightBlue: 'rgba(243, 243, 243, 1)',
+      brandGreen: 'rgba(255, 107, 53, 0.2)',
+      brandGreenDark: 'rgba(0, 45, 66, 0.1)',
     },
   },
 
@@ -217,19 +218,19 @@ export const COLORS = {
   // Use these when updating tailwind.config.ts
   // ═══════════════════════════════════════════════════════════════════════════
   tailwind: {
-    'brand-green': '#6632d6',
-    'brand-green-light': '#6632d6',
-    'brand-green-medium': '#6632d6',
-    'brand-green-dark': '#6632d6',
-    'hero-bg': '#c4eafa',
-    'light-blue': '#eaf5ff',
-    'review-blue': '#eaeff5',
-    'prequalify-blue': '#e6f4ff',
-    'header-bg': '#f9f9f9',
-    'footer-bg': '#121319',
-    'light-gray': '#efefef',
+    'brand-green': '#FF6B35',
+    'brand-green-light': '#FFF0E8',
+    'brand-green-medium': '#FF6B35',
+    'brand-green-dark': '#002D42',
+    'hero-bg': '#FFFFFF',
+    'light-blue': '#F3F3F3',
+    'review-blue': '#F3F3F3',
+    'prequalify-blue': '#FFF0E8',
+    'header-bg': '#FFFFFF',
+    'footer-bg': '#002D42',
+    'light-gray': '#F3F3F3',
     'border-gray': '#dadada',
-    'dark-gray': '#222222',
+    'dark-gray': '#002D42',
     'sold-overlay': '#5f5f5f',
   },
 };
