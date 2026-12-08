@@ -9,7 +9,7 @@ const CARD = {
   heading: "Finance",
   title: "No commitment required.",
   subheading: "Get pre-approved to see rates and terms for cars that fit your budget.",
-  color: "#FF8D7D",
+  color: "#FF6B35",
   image: "/driveway/drivers-seat/finance.jpg",
   imageAlt: "Woman looking at Carma Credit on her mobile phone",
   listItems: [
@@ -96,7 +96,7 @@ const DriversSeat = () => {
                   html.scrollTop = 0;
                   document.body.scrollTop = 0;
                 }}
-                className="inline-flex w-full items-center justify-center rounded-full border-2 border-[#6632d6] bg-[#6632d6] px-8 py-3 text-[16px] font-semibold text-white hover:border-[#0f4094] hover:bg-[#0f4094] sm:w-auto"
+                className="inline-flex w-full items-center justify-center rounded-full border-2 border-[#002D42] bg-[#002D42] px-8 py-3 text-[16px] font-semibold text-white hover:border-[#0f4094] hover:bg-[#0f4094] sm:w-auto"
               >
                 Get Pre-Approved
               </Link>
