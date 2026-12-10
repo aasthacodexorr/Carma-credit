@@ -262,12 +262,10 @@ const Reviews = () => {
       }}
     >
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
-        <Reveal className="mb-8 flex flex-col items-start justify-between gap-4 md:mb-10 md:flex-row md:items-end">
-          <div>
-            <h2 className="max-w-[560px] text-[clamp(1.75rem,4vw,2.5rem)] font-extrabold leading-[1.15] tracking-[-0.6px] text-[#002D42]">
-              People Like You. Approved for What&apos;s Next.
-            </h2>
-          </div>
+        <Reveal className="mb-8 text-center md:mb-10">
+          <h2 className="mx-auto text-center text-[clamp(1.75rem,4vw,2.5rem)] font-extrabold leading-[1.15] tracking-[-0.6px] text-[#002D42]">
+            People Like You. Approved for What&apos;s Next.
+          </h2>
         </Reveal>
 
         <div className="relative px-0 md:px-4">

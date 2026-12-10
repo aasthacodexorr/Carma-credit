@@ -31,7 +31,7 @@ const TrustPerksBar = () => {
   return (
     <section className="w-full bg-white py-12 text-[#002D42] sm:py-16">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
-        <h2 className="lg:text-center text-3xl font-extrabold tracking-tight text-[#002D42] sm:text-4xl">
+        <h2 className="text-center text-3xl font-extrabold tracking-tight text-[#002D42] sm:text-4xl">
           Why buy from Carma?
         </h2>
 
@@ -40,10 +40,10 @@ const TrustPerksBar = () => {
             {perks.map((perk, index) => (
               <div
                 key={index}
-                className="flex flex-col items-start p-6 text-left sm:p-7"
+                className="flex flex-col items-center p-6 text-center sm:p-7 lg:items-start lg:text-left"
               >
                 {/* Icon */}
-                <div className="flex h-14 w-14">
+                <div className="flex h-14 w-14 items-center justify-center">
                   <div
                     className="h-16 w-16 bg-[#FF6B35]"
                     style={{

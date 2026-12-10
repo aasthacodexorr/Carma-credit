@@ -307,19 +307,24 @@ export default function UnderstandingCreditPage() {
         </section>
 
         {/* ================= SECTION 4: FAQ / COMMON QUESTIONS ================= */}
-        <section className="pt-16 pb-4 bg-white">
+        <section className="bg-[#F4F6F8] py-14 sm:py-20">
           <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
-            <div className="text-center mb-12">
-              <span className="text-base font-bold tracking-widest text-brand uppercase mb-2 block">
-                COMMON QUESTIONS
-              </span>
-              <h2 className="text-2xl sm:text-4xl font-extrabold text-[#002D42]">
-                Your Credit Questions, Answered.
-              </h2>
-            </div>
+            <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start lg:gap-16">
+              <div className="text-left lg:col-span-4">
+                <span className="text-sm font-bold tracking-widest text-brand uppercase mb-2 block">
+                  COMMON QUESTIONS
+                </span>
+                <h2 className="text-3xl font-extrabold leading-[1.15] tracking-tight text-[#002D42] sm:text-4xl">
+                  Your Credit Questions, Answered.
+                </h2>
+                <p className="mt-3 text-[15px] leading-relaxed text-[#555555] sm:text-base">
+                  Have questions about rebuilding your credit? We&apos;ve got you covered.
+                </p>
+              </div>
 
-            <div className="max-w-4xl mx-auto space-y-4">
-              <FaqAccordion faqs={faqs} />
+              <div className="lg:col-span-8">
+                <FaqAccordion faqs={faqs} variant="minimal" defaultOpen={null} />
+              </div>
             </div>
           </div>
         </section>
