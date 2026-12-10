@@ -47,7 +47,7 @@ export default function CreditSpecialists() {
         </div>
 
         {/* Specialists Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 items-center px-3 lg:px-0">
           {specialists.map((person, index) => (
             <div key={index} className="flex flex-col items-center group">
               {/* Image & Quote Row Container */}
