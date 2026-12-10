@@ -35,10 +35,10 @@ const HowItWorksSteps = () => {
   ];
 
   return (
-    <section className="w-full bg-white py-10 text-[#002D42] sm:py-4">
+    <section className="w-full bg-white pt-0 pb-6 text-[#002D42] sm:py-0">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
         {/* Section Header */}
-        <h2 className="text-left text-3xl font-extrabold tracking-tight text-[#002D42] sm:text-4xl">
+        <h2 className="text-left lg:text-center text-3xl font-extrabold tracking-tight text-[#002D42] sm:text-4xl">
           How it works
         </h2>
 
@@ -78,7 +78,7 @@ const HowItWorksSteps = () => {
         </div>
 
         {/* CTA */}
-        <div className="mt-8 flex justify-start">
+        <div className="mt-8 flex justify-start lg:justify-center">
           <Link
             href="/financing"
             className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-3.5 text-base font-bold text-white shadow-md shadow-[#FF6B35]/20 transition-all duration-200 hover:bg-[#002D42] hover:text-white"
