@@ -23,8 +23,8 @@ export default function CreditSpecialists() {
   ];
 
   return (
-    <section className="bg-[#F3F3F3] py-16 lg:py-20 px-8 md:px-8 lg:px-8 relative overflow-hidden">
-      <div className="mx-auto max-w-[1480px] px-0 sm:px-12 xl:px-16">
+    <section className="relative overflow-hidden bg-[#F3F3F3] py-16 lg:py-20">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
         {/* Header Content */}
         <div className="text-center relative mb-8">
           <p className="text-base md:text-base font-semibold tracking-widest text-[#FF6B35] uppercase mb-2">

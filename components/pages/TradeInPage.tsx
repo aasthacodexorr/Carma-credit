@@ -89,8 +89,8 @@ const TradeIn = () => {
       <PageShell>
 
       {/* Hero / Quote form */}
-      <section className="relative w-full px-4 lg:mt-6 xl:px-24">
-        <div className="relative z-10 mx-auto flex max-w-[1400px] flex-col items-center justify-between gap-6 px-0 pb-5 pt-4 md:px-9 lg:flex-row lg:items-start lg:gap-10 lg:pt-8">
+      <section className="relative w-full lg:mt-6">
+        <div className="relative z-10 mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-6 px-4 pb-5 pt-4 sm:px-6 xl:px-10 lg:flex-row lg:items-start lg:gap-10 lg:pt-8">
           <div className="w-full text-left lg:w-auto">
             <h1 className="max-w-xl text-[28px] font-bold leading-[1.1] tracking-tight text-gray-950 sm:text-[34px] md:text-[44px] lg:text-[66px]">
               Sell my car the easy way.
@@ -203,8 +203,8 @@ const TradeIn = () => {
       </section>
 
       {/* How it works */}
-      <section className="mx-auto w-full -mt-5 lg:mt-0 lg:px-24">
-        <div className="mx-auto px-4 py-8 lg:max-w-[1400px] lg:px-0 lg:py-10">
+      <section className="mx-auto w-full -mt-5 lg:mt-0">
+        <div className="mx-auto max-w-[1440px] px-4 py-8 sm:px-6 xl:px-10 lg:py-10">
           <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-[1fr_1.1fr] lg:gap-10 lg:pl-10">
             <div className="relative aspect-[16/10] h-auto w-full overflow-hidden rounded-[24px] sm:aspect-[16/11] md:rounded-[32px] lg:aspect-auto lg:h-auto lg:min-h-full">
               <Image
@@ -252,8 +252,8 @@ const TradeIn = () => {
       </section>
 
       {/* FAQs */}
-      <section className="mb-2 w-full px-3 lg:mb-12 lg:mt-0 lg:px-24">
-        <div className="mx-auto max-w-[1400px] px-2 py-4 md:px-9 lg:py-2">
+      <section className="mb-2 w-full lg:mb-12 lg:mt-0">
+        <div className="mx-auto max-w-[1440px] px-4 py-4 sm:px-6 xl:px-10 lg:py-2">
           <div className="mb-5 text-center md:mb-6">
             <h2 className="text-[28px] font-semibold leading-tight text-foreground md:text-[36px] lg:text-[44px]">
               Popular selling questions

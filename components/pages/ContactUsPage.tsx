@@ -111,7 +111,7 @@ export default function ContactUs() {
             SECTION 1: HERO & FORM
         ========================= */}
         <section className="w-full py-10 lg:py-14">
-          <div className="mx-auto w-full max-w-[1480px] px-4 sm:px-12 xl:px-16">
+          <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 xl:px-10">
             <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-16">
 
               {/* LEFT CONTENT */}
@@ -193,7 +193,7 @@ export default function ContactUs() {
             SECTION 2: FEATURE BADGES
         ========================= */}
         <section className="w-full border-b border-slate-200 bg-white py-6 shadow-sm">
-          <div className="mx-auto max-w-[1480px] px-3 sm:px-12 xl:px-16">
+          <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
             <div className="grid grid-cols-4 gap-2 lg:gap-6 lg:divide-x lg:divide-slate-200">
               {FEATURES.map((perk, index) => (
                 <div
@@ -233,7 +233,7 @@ export default function ContactUs() {
             SECTION 3: REAL PEOPLE BANNER & FAQS
         ========================= */}
         <section className="relative w-full py-0 sm:py-16 lg:py-0 my-16">
-          <div className="w-full max-w-[1480px] mx-auto px-4 sm:px-12 xl:px-16">
+          <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 xl:px-10">
             <div className="flex gap-8 flex-col lg:flex-row items-start">
               {/* Left Column: Specialist Photo with Script Overlay */}
               <div className="lg:col-span-6">

@@ -73,7 +73,7 @@ export default function AutoLoanFraudPage() {
           </div>
 
           {/* TEXT CONTENT — sits cleanly on its own on mobile, overlays the masked image on desktop */}
-          <div className="relative z-20 mx-auto w-full max-w-[1480px] px-6 pt-10 pb-8 sm:px-12 sm:pt-14 xl:px-16 lg:py-0">
+          <div className="relative z-20 mx-auto w-full max-w-[1440px] px-4 pt-10 pb-8 sm:px-6 sm:pt-14 xl:px-10 lg:py-0">
             <div className="max-w-xl">
 
               <div className="mb-2">
@@ -96,7 +96,7 @@ export default function AutoLoanFraudPage() {
               <div className="mb-8">
                 <Link
                   href="/financing"
-                  className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-4 text-base font-bold text-[#002D42] hover:bg-[#002D42] hover:text-white shadow-lg shadow-[#FF6B35]/20 transition-all duration-300  group"
+                  className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-4 text-base font-bold text-white hover:bg-[#002D42] hover:text-white shadow-lg shadow-[#FF6B35]/20 transition-all duration-300  group"
                 >
                   <span>Get Started Safely</span>
                   <ArrowRight className="h-5 w-5 stroke-[2.5] group-hover:translate-x-1 transition-transform" />
@@ -123,7 +123,7 @@ export default function AutoLoanFraudPage() {
 
         {/* ================= SECTION 2: WHAT IS AUTO LOAN FRAUD? ================= */}
         <section className="py-8 lg:py-20 bg-white">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="max-w-[1440px] px-4 sm:px-6 xl:px-10 mx-auto">
             <div className="bg-[#FFF0E8] border border-orange-100 rounded-3xl p-8 sm:p-12 lg:p-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7">
                 <span className="text-brand uppercase tracking-widest text-base font-bold block mb-2">
@@ -153,7 +153,7 @@ export default function AutoLoanFraudPage() {
 
         {/* ================= SECTION 3: TYPES OF AUTO LOAN FRAUD ================= */}
         <section className="py-10 lg:py-20 bg-[#FFF0E8]">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="max-w-[1440px] px-4 sm:px-6 xl:px-10 mx-auto">
             <div className="text-center max-w-2xl mx-auto mb-16">
               <span className="text-brand uppercase tracking-widest text-base font-bold block mb-2">
                 TYPES OF AUTO LOAN FRAUD
@@ -216,7 +216,7 @@ export default function AutoLoanFraudPage() {
 
         {/* ================= SECTION 4: TIPS TO STAY SAFE ================= */}
         <section className="py-20 bg-white">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="max-w-[1440px] px-4 sm:px-6 xl:px-10 mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
               <div className="lg:col-span-6">
                 <div className="relative w-full overflow-hidden rounded-3xl shadow-md border border-orange-100 bg-[#FFF0E8]">
@@ -265,7 +265,7 @@ export default function AutoLoanFraudPage() {
 
         {/* ================= SECTION 5: WATCH FOR RED FLAGS ================= */}
         <section className="py-20 bg-[#FFF0E8]">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="max-w-[1440px] px-4 sm:px-6 xl:px-10 mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
               <div className="lg:col-span-7 flex flex-col justify-between">
                 <div>
@@ -310,7 +310,7 @@ export default function AutoLoanFraudPage() {
                   </div>
 
                   <div className="w-full">
-                    <Link href={"/contact-us"} className="bg-[#FF6B35]  text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold text-base px-8 py-4 rounded-full w-full inline-flex items-center justify-center gap-2 transition-all shadow-md mb-4">
+                    <Link href={"/contact-us"} className="bg-[#FF6B35]  text-white hover:bg-[#002D42] hover:text-white font-semibold text-base px-8 py-4 rounded-full w-full inline-flex items-center justify-center gap-2 transition-all shadow-md mb-4">
                       Talk to Our Team <ArrowRight size={18} />
                     </Link>
                     <p className="text-sm text-gray-400">Your security is important to us</p>
@@ -352,7 +352,7 @@ export default function AutoLoanFraudPage() {
           </div>
 
           {/* Content on the Dark Left Side */}
-          <div className="relative z-10 w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-6 xl:px-10">
             <div className="max-w-xl lg:max-w-2xl xl:max-w-3xl flex flex-col items-start justify-center">
               <span className="text-sm uppercase tracking-widest text-brand font-bold block mb-2">
                 Drive forward with confidence
@@ -369,7 +369,7 @@ export default function AutoLoanFraudPage() {
               <div>
                 <Link
                   href={"/financing"}
-                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
+                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-white hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
                 >
                   <span>Start my auto financing quiz</span>
                   <ArrowRight className="w-4 h-4" />

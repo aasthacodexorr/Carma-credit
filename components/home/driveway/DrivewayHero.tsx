@@ -38,7 +38,7 @@ const DrivewayHero = () => {
         />
 
         {/* Centered Hero Content */}
-        <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center">
+        <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col items-center px-4 sm:px-6 xl:px-10">
           <motion.h1
             {...enter(0.05, 20)}
             className="text-3xl font-black tracking-tight text-white drop-shadow-sm sm:text-5xl md:text-[40px] leading-[1.08]"
@@ -51,7 +51,7 @@ const DrivewayHero = () => {
           <motion.div {...enter(0.2)} className="mt-5">
             <Link
               href="/financing"
-              className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-3.5 text-base font-bold text-[#002D42] shadow-lg shadow-black/20 transition-all duration-300 hover:bg-[#002D42] hover:text-white"
+              className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-3.5 text-base font-bold text-white shadow-lg shadow-black/20 transition-all duration-300 hover:bg-[#002D42] hover:text-white"
             >
               <span>Start My 2-Minute Quiz</span>
               <ArrowRight className="h-4 w-4 stroke-[2.5]" />

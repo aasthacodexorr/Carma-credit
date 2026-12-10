@@ -5,8 +5,8 @@ import Image from 'next/image';
 
 export default function CreditScoreBanner() {
   return (
-    <section className="w-full bg-white pt-12 px-6 sm:px-6 lg:px-8 overflow-hidden">
-      <div className="max-w-[1480px] px-0 sm:px-12 xl:px-16 mx-auto flex flex-col lg:flex-row items-center justify-between gap-12">
+    <section className="w-full bg-white pt-12 overflow-hidden">
+      <div className="mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-12 px-4 sm:px-6 lg:flex-row xl:px-10">
 
         {/* Left Content Area */}
         <div className="flex-1 max-w-xl text-left">
@@ -20,7 +20,7 @@ export default function CreditScoreBanner() {
           <div className="mb-8 flex justify-start">
             <Link 
               href="/financing" 
-              className="inline-flex items-center justify-center bg-[#FF6B35] hover:bg-[#002D42] text-[#002D42] hover:text-white font-bold py-3.5 px-8 rounded-full shadow-md transition-all duration-200 transform hover:-translate-y-0.5 text-base"
+              className="inline-flex items-center justify-center bg-[#FF6B35] hover:bg-[#002D42] text-white hover:text-white font-bold py-3.5 px-8 rounded-full shadow-md transition-all duration-200 transform hover:-translate-y-0.5 text-base"
             >
               Check My Credit Score <ArrowRight className="ml-2 w-5 h-5" />
             </Link> 

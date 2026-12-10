@@ -77,7 +77,7 @@ export default function ThankYouPage() {
           </div>
 
           {/* ================= MAIN CONTENT ================= */}
-          <div className="relative z-10 w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative z-10 mx-auto w-full max-w-[1440px] px-4 sm:px-6 xl:px-10">
 
             {/* ================= MOBILE BACKGROUND IMAGE CONTAINER ================= */}
             {/* Mobile only: The image acts as a blurred background wrapper behind the top hero text */}
@@ -335,7 +335,7 @@ export default function ThankYouPage() {
         {/* ========================================================================= */}
         {/* SECTION 2: MEET THE TEAM */}
         {/* ========================================================================= */}
-        <section className="w-full max-w-[1480px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-24 pt-16 sm:pt-20 lg:pt-24 mb-14 sm:mb-16">
+        <section className="mx-auto mb-14 w-full max-w-[1440px] px-4 pt-16 sm:mb-16 sm:px-6 sm:pt-20 lg:pt-24 xl:px-10">
           {/* Section Header with Handwritten Decorative Note on Right */}
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
             <div>
@@ -377,7 +377,7 @@ export default function ThankYouPage() {
         {/* ========================================================================= */}
         {/* SECTION 4: GET READY FOR THE NEXT STEP */}
         {/* ========================================================================= */}
-        <section className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 mb-16 sm:mb-20">
+        <section className="mx-auto mb-16 w-full max-w-[1440px] px-4 sm:mb-20 sm:px-6 xl:px-10">
           <div className="w-full rounded-3xl bg-[#f4f6fb] p-6 sm:p-8 lg:py-10 lg:px-9 border border-[#e8ecf4]">
             {/* Header */}
             <div className="mb-6 sm:mb-8">

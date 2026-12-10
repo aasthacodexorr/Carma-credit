@@ -261,7 +261,7 @@ const Reviews = () => {
         paused.current = false;
       }}
     >
-      <div className="mx-auto max-w-[1480px] px-5 sm:px-12 xl:px-14">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
         <Reveal className="mb-8 flex flex-col items-start justify-between gap-4 md:mb-10 md:flex-row md:items-end">
           <div>
             <h2 className="max-w-[560px] text-[clamp(1.75rem,4vw,2.5rem)] font-extrabold leading-[1.15] tracking-[-0.6px] text-[#002D42]">

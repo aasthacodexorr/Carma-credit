@@ -22,7 +22,7 @@ const NAVY = '#002D42';
 const PANEL_PINK = '#FFF0E8';
 const SECTION_GRAY = '#F4F5F7';
 
-const WRAPPER = 'max-w-[1480px] px-4 sm:px-12 xl:px-16 mx-auto';
+const WRAPPER = 'max-w-[1440px] px-4 sm:px-6 xl:px-10 mx-auto';
 
 const TERM_OPTIONS = [24, 36, 48, 60, 72, 84, 96];
 
@@ -498,10 +498,10 @@ export default function PaymentCalculator() {
                 </section>
 
                 {/* ---------------- Factors ---------------- */}
-                <section className="py-10 md:py-14 max-w-[1480px] mx-auto px-4 sm:px-12 xl:px-16">
+                <section className="py-10 md:py-14 max-w-[1440px] mx-auto px-4 sm:px-6 xl:px-10">
                     <div
                         className={
-                            'py-10 px-6  rounded-2xl  max-w-[1480px] mx-auto px-4 sm:px-12 xl:px-16'
+                            'py-10 px-6 sm:px-10 rounded-2xl'
                         }
                         style={{ backgroundColor: SECTION_GRAY }}
                     >
@@ -558,7 +558,7 @@ export default function PaymentCalculator() {
                         />
                     </div>
 
-                    <div className="relative z-10 w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-6 xl:px-10">
                         <div className="max-w-xl lg:max-w-2xl xl:max-w-3xl flex flex-col items-start justify-center">
                             <h2 className="text-2xl sm:text-3xl lg:text-[34px] xl:text-[34px] font-extrabold text-white tracking-tight leading-tight mb-2 sm:mb-3">
                                 Ready to see what you could qualify for?
@@ -569,7 +569,7 @@ export default function PaymentCalculator() {
                             <div>
                                 <a
                                     href="/financing"
-                                    className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
+                                    className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-white hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
                                 >
                                     <span>Start My Auto Financing Quiz</span>
                                     <span className="text-base leading-none">→</span>

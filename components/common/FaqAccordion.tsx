@@ -62,7 +62,7 @@ export default function FaqAccordion({
               <span
                 className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-all duration-300 sm:mt-0 sm:h-9 sm:w-9 ${
                   isOpen
-                    ? "bg-[#FF6B35] text-[#002D42]"
+                    ? "bg-[#FF6B35] text-white"
                     : "bg-white text-[#555555] ring-1 ring-zinc-200 group-hover:text-[#FF6B35] group-hover:ring-[#FF6B35]/40"
                 }`}
               >
