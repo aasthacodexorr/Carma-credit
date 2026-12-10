@@ -29,19 +29,19 @@ export default function CreditScoreBanner() {
           {/* Feature Checkmarks List */}
           <div className="flex flex-col lg:flex-row lg:items-center justify-start gap-6 text-[#555555] font-semibold text-base">
             <div className="flex items-center gap-2">
-              <div className="w-5 h-5 rounded-full bg-[#FF6B35] flex items-center justify-center text-[#002D42]">
+              <div className="w-5 h-5 rounded-full bg-[#FF6B35] flex items-center justify-center text-white">
                 <Check className="w-3.5 h-3.5 stroke-[3]" />
               </div>
               <span>Soft Pull</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-5 h-5 rounded-full bg-[#FF6B35] flex items-center justify-center text-[#002D42]">
+              <div className="w-5 h-5 rounded-full bg-[#FF6B35] flex items-center justify-center text-white">
                 <Check className="w-3.5 h-3.5 stroke-[3]" />
               </div>
               <span>No Impact</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-5 h-5 rounded-full bg-[#FF6B35] flex items-center justify-center text-[#002D42]">
+              <div className="w-5 h-5 rounded-full bg-[#FF6B35] flex items-center justify-center text-white">
                 <Check className="w-3.5 h-3.5 stroke-[3]" />
               </div>
               <span>Instant Results</span>

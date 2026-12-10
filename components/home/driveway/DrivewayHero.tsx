@@ -61,21 +61,21 @@ const DrivewayHero = () => {
           {/* Trust Check Items */}
           <div className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5 text-sm font-medium text-white/95 sm:text-base">
             <div className="flex items-center gap-2">
-              <div className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#FF6B35] text-[#002D42]">
+              <div className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#FF6B35] text-white">
                 <Check className="h-3 w-3 stroke-[3]" />
               </div>
               <span>No judgment.</span>
             </div>
 
             <div className="flex items-center gap-2">
-              <div className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#FF6B35] text-[#002D42]">
+              <div className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#FF6B35] text-white">
                 <Check className="h-3 w-3 stroke-[3]" />
               </div>
               <span>No obligation.</span>
             </div>
 
             <div className="flex items-center gap-2">
-              <div className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#FF6B35] text-[#002D42]">
+              <div className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#FF6B35] text-white">
                 <Check className="h-3 w-3 stroke-[3]" />
               </div>
               <span>Automotive financing only</span>
