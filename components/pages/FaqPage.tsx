@@ -8,29 +8,27 @@ import { FAQS } from "@/constants/faqs";
 export default function FaqPage() {
   return (
     <PageShell>
-      <main className="min-h-screen bg-white">
-        <section className="relative overflow-hidden px-4 pb-8 pt-10 md:px-8 md:pb-10 md:pt-14">
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-x-0 top-0 h-56 bg-[radial-gradient(ellipse_at_top,_rgba(20,81,181,0.10),_transparent_65%)]"
-          />
-          <Reveal className="relative mx-auto max-w-[900px] text-left">
-            <p className="mb-1 text-[13px] font-semibold uppercase tracking-[0.14em] text-brand">
-              Help center
-            </p>
-            <h1 className="mb-1 text-[clamp(1.75rem,6vw,3rem)] font-bold tracking-tight text-zinc-900">
-              Frequently asked questions
-            </h1>
-            <p className="max-w-xl text-[15px] leading-relaxed text-zinc-500 sm:text-[16px]">
-              You&apos;ve got questions? We&apos;ve got answers about financing, credit, and getting
-              approved with Carma Credit.
-            </p>
-          </Reveal>
-        </section>
+      <main className="dw-font min-h-screen bg-[#F4F6F8]">
+        <section className="w-full py-14 sm:py-20">
+          <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
+            <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start lg:gap-16">
+              <Reveal className="text-left lg:col-span-4">
+                <p className="mb-2 text-sm font-bold uppercase tracking-widest text-brand">
+                  Help center
+                </p>
+                <h1 className="text-3xl font-extrabold leading-[1.15] tracking-tight text-[#002D42] sm:text-4xl">
+                  Frequently asked questions
+                </h1>
+                <p className="mt-3 text-[15px] leading-relaxed text-[#555555] sm:text-base">
+                  You&apos;ve got questions? We&apos;ve got answers about financing, credit, and
+                  getting approved with Carma Credit.
+                </p>
+              </Reveal>
 
-        <section className="px-4 pb-14 md:px-8 md:pb-20">
-          <div className="mx-auto max-w-[900px]">
-            <FaqAccordion faqs={FAQS} />
+              <div className="lg:col-span-8">
+                <FaqAccordion faqs={FAQS} variant="minimal" defaultOpen={null} />
+              </div>
+            </div>
           </div>
         </section>
       </main>
