@@ -25,31 +25,31 @@ const reviews: Review[] = [
   {
     name: "Sarah K.",
     vehicle: "2024 Toyota RAV4",
-    image: "/images/r3.png",
+    image: "/images/r32.png",
     text: "I was turned down before and honestly didn't think I'd get approved. Carma Credit made everything easy. I still can't believe I got the car I wanted!",
   },
   {
     name: "Michael T.",
     vehicle: "2024 Ford F-150",
-    image: "/images/r1.png",
+    image: "/images/r12.png",
     text: "I needed a truck for work but my credit wasn't perfect. They were just focused on helping me get approved and into the right truck. Loving my F-150!",
   },
   {
     name: "Danielle R.",
     vehicle: "2024 Nissan Rogue",
-    image: "/images/r5.png",
+    image: "/images/r55.png",
     text: "As a mom, I needed something reliable with room for my kids. Carma Credit listened to what I needed and helped me get into my Rogue. So thankful!",
   },
   {
     name: "Andre & Nicole B.",
     vehicle: "2024 Genesis",
-    image: "/images/r4.png",
+    image: "/images/r44.png",
     text: "We thought our credit situation would limit our options. The team explained everything and helped us find a beautiful Genesis. The whole experience was better than we expected.",
   },
   {
     name: "Marcus & Jayden W.",
     vehicle: "2024 RAM",
-    image: "/images/r2.png",
+    image: "/images/r22.png",
     text: "My son and I came in not knowing what was possible. They worked with us, kept it simple and got us into this RAM. Can't believe we got the truck!",
   },
   {
@@ -63,26 +63,26 @@ const reviews: Review[] = [
     name: "Tanya J.",
     location: "Etobicoke, ON",
     vehicle: "2024 GMC Terrain",
-    image: "/images/r6.png",
+    image: "/images/r66.png",
     text: "I work long shifts and really needed a dependable SUV. I had some credit challenges, but they treated me with respect and helped me get approved for my Terrain.",
   },
   {
     name: "Chris & Ashley M.",
     location: "Hamilton, ON",
     vehicle: "2024 Jeep Wrangler Rubicon",
-    image: "/images/r7.png",
+    image: "/images/r77.png",
     text: "We always wanted a Wrangler but didn’t think we could make it work. Carma Credit helped us understand our options and got us into our dream Jeep!",
   },
   {
     name: "Brianna C.",
     vehicle: "2024 Mercedes-Benz GLC",
-    image: "/images/r8.png",
+    image: "/images/r88.png",
     text: "I still can't believe this is my car! I thought my credit meant I had to settle. Carma Credit helped me get approved and into the Mercedes I really wanted.",
   },
   {
     name: "Jennifer L.",
     vehicle: "2024 Nissan Sentra",
-    image: "/images/r9.png",
+    image: "/images/r99.png",
     text: "I needed a safe, reliable car for me and my daughter. They didn't judge my situation — they just helped. Now we have our Sentra and I couldn't be happier.",
   },
 ];
@@ -302,7 +302,7 @@ const Reviews = () => {
                         src={r.image}
                         alt={r.name}
                         fill
-                        className="object-cover"
+                        className="object-cover object-top"
                       />
                     </div>
 
