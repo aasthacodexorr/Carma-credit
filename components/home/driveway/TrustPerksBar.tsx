@@ -1,56 +1,70 @@
-import React from "react";
+import Image from "next/image";
 
 const TrustPerksBar = () => {
-  const perks = [
+  const cards = [
     {
-      icon: "/images/car.png",
+      number: "1",
       title: "2,500+ Vehicles",
+      image: "/images/how-we-do-vehicles.jpg",
+      description:
+        "Browse thousands of quality vehicles from trusted dealers across the country.",
     },
     {
-      icon: "/images/people.png",
+      number: "2",
       title: "Trusted Lending Partners",
+      image: "/images/how-we-do-lenders.jpg",
+      description:
+        "We work with a wide network of lenders to find financing options that fit your budget.",
     },
     {
-      icon: "/images/deal.png",
+      number: "3",
       title: "Across Canada",
+      image: "/images/how-we-do-canada.jpg",
+      description:
+        "Wherever you live in Canada, we help you get approved and into your next ride.",
     },
     {
-      icon: "/images/verified.png",
+      number: "4",
       title: "Real People Who Care",
+      image: "/images/how-we-do-people.jpg",
+      description:
+        "Our credit specialists guide you every step of the way with zero judgment.",
     },
   ];
 
   return (
-    <section className="w-full border-b border-slate-200 bg-white py-6 shadow-sm">
-      <div className="mx-auto max-w-[1480px] px-2 sm:px-12 xl:px-16">
-        <div className="grid grid-cols-4 gap-2 lg:gap-6 lg:divide-x lg:divide-slate-200">
-          {perks.map((perk, index) => (
+    <section className="w-full bg-white pt-5 text-[#002D42] sm:pt-7 sm:pb-8">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
+        <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {cards.map((card) => (
             <div
-              key={index}
-              className="flex flex-col items-center justify-start text-center lg:px-6 first:lg:pl-0 last:lg:pr-0"
+              key={card.number}
+              className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-[0_1px_3px_rgba(0,0,0,0.04)] transition-all duration-200 hover:border-slate-300 hover:shadow-md"
             >
-              {/* Icon Container */}
-              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full sm:h-12 sm:w-12 lg:h-16 lg:w-16 bg-[#FFF0E8]">
-                <div
-                  className="h-full w-full bg-[#FF6B35]"
-                  style={{
-                    maskImage: `url(${perk.icon})`,
-                    WebkitMaskImage: `url(${perk.icon})`,
-                    maskRepeat: "no-repeat",
-                    WebkitMaskRepeat: "no-repeat",
-                    maskPosition: "center",
-                    WebkitMaskPosition: "center",
-                    maskSize: "50%", // Uniform scaling for all icons
-                    WebkitMaskSize: "45%",
-                  }}
-                />
+              {/* Top White Header */}
+              <div className="flex min-h-[60px] items-center justify-between bg-white px-5 py-4">
+                <h3 className="text-base font-bold leading-snug text-[#002D42]">
+                  {card.number}. {card.title}
+                </h3>
               </div>
 
-              {/* Text Container with fixed height/flex alignment to match start lines */}
-              <div className="mt-2 flex h-10 sm:h-12 items-start justify-center">
-                <p className="w-full max-w-[90px] text-[11px] font-medium leading-tight text-[#002D42] sm:max-w-[135px] sm:text-sm lg:text-base lg:font-bold">
-                  {perk.title}
-                </p>
+              {/* Bottom Photo with Dark Overlay & White Text */}
+              <div className="relative aspect-[4/3] w-full flex-1 overflow-hidden bg-slate-100">
+                <Image
+                  src={card.image}
+                  alt={card.title}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div
+                  className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
+                  aria-hidden="true"
+                />
+                <div className="absolute inset-x-0 bottom-0 p-5 text-left">
+                  <p className="text-sm font-medium leading-snug text-white drop-shadow-sm">
+                    {card.description}
+                  </p>
+                </div>
               </div>
             </div>
           ))}
