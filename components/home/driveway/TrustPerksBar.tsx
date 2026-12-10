@@ -1,73 +1,76 @@
-import Image from "next/image";
+import React from "react";
 
 const TrustPerksBar = () => {
-  const cards = [
+  const perks = [
     {
-      number: "1",
+      icon: "/images/car.png",
       title: "2,500+ Vehicles",
-      image: "/images/how-we-do-vehicles.jpg",
       description:
         "Browse thousands of quality vehicles from trusted dealers across the country.",
     },
     {
-      number: "2",
+      icon: "/images/people.png",
       title: "Trusted Lending Partners",
-      image: "/images/how-we-do-lenders.jpg",
       description:
         "We work with a wide network of lenders to find financing options that fit your budget.",
     },
     {
-      number: "3",
+      icon: "/images/deal.png",
       title: "Across Canada",
-      image: "/images/how-we-do-canada.jpg",
       description:
         "Wherever you live in Canada, we help you get approved and into your next ride.",
     },
     {
-      number: "4",
+      icon: "/images/verified.png",
       title: "Real People Who Care",
-      image: "/images/how-we-do-people.jpg",
       description:
         "Our credit specialists guide you every step of the way with zero judgment.",
     },
   ];
 
   return (
-    <section className="w-full bg-white pt-5 text-[#002D42] sm:pt-7 sm:pb-8">
+    <section className="w-full bg-white py-12 text-[#002D42] sm:py-16">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
-        <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {cards.map((card) => (
-            <div
-              key={card.number}
-              className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-[0_1px_3px_rgba(0,0,0,0.04)] transition-all duration-200 hover:border-slate-300 hover:shadow-md"
-            >
-              {/* Top White Header */}
-              <div className="flex min-h-[60px] items-center justify-between bg-white px-5 py-4">
-                <h3 className="text-base font-bold leading-snug text-[#002D42]">
-                  {card.number}. {card.title}
-                </h3>
-              </div>
+        <h2 className="lg:text-center text-3xl font-extrabold tracking-tight text-[#002D42] sm:text-4xl">
+          Why buy from Carma?
+        </h2>
 
-              {/* Bottom Photo with Dark Overlay & White Text */}
-              <div className="relative aspect-[4/3] w-full flex-1 overflow-hidden bg-slate-100">
-                <Image
-                  src={card.image}
-                  alt={card.title}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div
-                  className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
-                  aria-hidden="true"
-                />
-                <div className="absolute inset-x-0 bottom-0 p-5 text-left">
-                  <p className="text-sm font-medium leading-snug text-white drop-shadow-sm">
-                    {card.description}
-                  </p>
+        <div className="mt-8 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.03)]">
+          <div className="grid grid-cols-1 divide-y divide-slate-200 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+            {perks.map((perk, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-start p-6 text-left sm:p-7"
+              >
+                {/* Icon */}
+                <div className="flex h-14 w-14">
+                  <div
+                    className="h-16 w-16 bg-[#FF6B35]"
+                    style={{
+                      maskImage: `url(${perk.icon})`,
+                      WebkitMaskImage: `url(${perk.icon})`,
+                      maskRepeat: "no-repeat",
+                      WebkitMaskRepeat: "no-repeat",
+                      maskPosition: "center",
+                      WebkitMaskPosition: "center",
+                      maskSize: "70%",
+                      WebkitMaskSize: "70%",
+                    }}
+                  />
                 </div>
+
+                {/* Title */}
+                <h3 className="mt-4 text-lg font-bold leading-snug text-[#002D42]">
+                  {perk.title}
+                </h3>
+
+                {/* Description */}
+                <p className="mt-2 text-sm leading-relaxed text-[#555555]">
+                  {perk.description}
+                </p>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
     </section>
