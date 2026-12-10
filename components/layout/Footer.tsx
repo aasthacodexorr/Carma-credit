@@ -57,7 +57,7 @@ const Footer = () => {
 
   return (
     <footer className="dw-font w-full bg-[#002D42]">
-      <div className="mx-auto max-w-[1440px] px-5 pb-10 pt-14 sm:px-8 lg:px-[55px] lg:pb-12 lg:pt-16">
+      <div className="mx-auto max-w-[1440px] px-4 pb-10 pt-14 sm:px-6 lg:pb-12 lg:pt-16 xl:px-10">
         {/* Top Row: Brand on left, 2 clean link columns on right */}
         <div className="flex flex-col justify-between gap-12 lg:flex-row lg:items-start">
           <div className="max-w-[340px]">

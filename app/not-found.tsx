@@ -59,7 +59,7 @@ export default function NotFound() {
                 <div className="mt-8 flex flex-wrap flex-col md:flex-row items-center justify-center gap-4">
               <Link
                 href="/financing"
-                className="inline-flex items-center justify-center rounded-full bg-[#FF6B35] px-8 py-3.5 text-[16px] font-bold text-[#002D42] transition-all duration-300 hover:scale-[1.03] hover:bg-[#002D42] hover:text-white"
+                className="inline-flex items-center justify-center rounded-full bg-[#FF6B35] px-8 py-3.5 text-[16px] font-bold text-white transition-all duration-300 hover:scale-[1.03] hover:bg-[#002D42] hover:text-white"
               >
                 Get Pre-Approved
               </Link>

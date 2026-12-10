@@ -182,7 +182,7 @@ export default function WhatDoINeedPage() {
           </div>
 
           {/* LEFT CONTENT: Vertically centered on solid light background with no overlap */}
-          <div className="relative z-20 w-full max-w-[1480px] mx-auto px-6 sm:px-10 lg:pl-16 xl:pl-24 py-8 sm:py-16 lg:py-20 lg:-mt-10">
+          <div className="relative z-20 mx-auto w-full max-w-[1440px] px-4 py-8 sm:px-6 sm:py-16 lg:-mt-10 lg:py-20 xl:px-10">
             <div className="max-w-[500px] xl:max-w-[600px] flex flex-col items-start justify-center">
               <span className="text-base sm:text-[18px] font-bold tracking-[0.2em] text-brand uppercase pb-2">
                 What do you need to finance a vehicle?
@@ -282,7 +282,7 @@ export default function WhatDoINeedPage() {
         {/* SECTION 2: THE ESSENTIALS — Documents You'll Need (6 Feature Cards) */}
         {/* ========================================================================= */}
         <section className="relative w-full py-16 sm:py-20 lg:py-16 bg-white lg:-mt-20">
-          <div className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 xl:px-10">
             {/* Section Header */}
             <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
               <span className="text-[12px] sm:text-[18px] font-bold tracking-[0.2em] text-brand uppercase block mb-1">
@@ -333,7 +333,7 @@ export default function WhatDoINeedPage() {
         {/* SECTION 3: HELPFUL TIPS — Make the Process Even Smoother */}
         {/* ========================================================================= */}
         <section className="relative w-full py-0 sm:py-16 lg:pb-20 lg:pt-0 bg-white">
-          <div className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 xl:px-10">
             {/* Single Unified Light-Pink Card Container containing both Heading and 3 Columns */}
             <div className="w-full rounded-2xl sm:rounded-3xl bg-[#F3F3F3] border border-[#FFD6C4]/80 py-10 px-6 sm:py-14 sm:px-8 lg:py-16 lg:px-12">
               {/* Header INSIDE Card */}
@@ -417,7 +417,7 @@ export default function WhatDoINeedPage() {
         {/* SECTION 4: YOU'RE NOT ALONE — We're Here to Help (Specialist Two-Column) */}
         {/* ========================================================================= */}
         <section className="relative w-full py-12 sm:py-16 lg:py-0 bg-white lg:mb-16">
-          <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-12 xl:px-18">
+          <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 xl:px-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center">
               {/* Left Column: Specialist Photo with Script Overlay */}
               <div className="lg:col-span-6">
@@ -457,7 +457,7 @@ export default function WhatDoINeedPage() {
                 <div>
                   <a
                     href="/financing"
-                    className="inline-flex items-center justify-center gap-2 px-7 sm:px-8 py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold text-[14px] sm:text-[15px] transition-colors duration-150 shadow-sm"
+                    className="inline-flex items-center justify-center gap-2 px-7 sm:px-8 py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-white hover:bg-[#002D42] hover:text-white font-semibold text-[14px] sm:text-[15px] transition-colors duration-150 shadow-sm"
                   >
                     <span>Talk to an Auto Financing Specialist</span>
                     <span className="text-base leading-none">→</span>
@@ -501,7 +501,7 @@ export default function WhatDoINeedPage() {
           </div>
 
           {/* Content on the Dark Left Side */}
-          <div className="relative z-10 w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative z-10 mx-auto w-full max-w-[1440px] px-4 sm:px-6 xl:px-10">
             <div className="max-w-xl lg:max-w-2xl xl:max-w-3xl flex flex-col items-start justify-center">
               <span className="text-[15px] sm:text-[12px] font-bold tracking-[0.2em] text-brand uppercase mb-2 sm:mb-2.5">
                 Ready To Get Started?
@@ -518,7 +518,7 @@ export default function WhatDoINeedPage() {
               <div>
                 <a
                   href="/financing"
-                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
+                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-white hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
                 >
                   <span>Start My Auto Financing Quiz</span>
                   <span className="text-base leading-none">→</span>

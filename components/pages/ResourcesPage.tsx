@@ -146,7 +146,7 @@ export default function ResourcesPage() {
           </div>
 
           {/* TEXT CONTENT — sits cleanly on its own on mobile, overlays the masked image on desktop */}
-          <div className="relative z-20 mx-auto w-full max-w-[1480px] px-6 pt-10 sm:px-12 sm:pt-14 xl:px-16 lg:py-0">
+          <div className="relative z-20 mx-auto w-full max-w-[1440px] px-4 pt-10 sm:px-6 sm:pt-14 xl:px-10 lg:py-0">
             <div className="max-w-xl">
               {/* Small Top Tagline */}
               <motion.div {...enter(0.0, 10)} className="mb-2">
@@ -175,8 +175,8 @@ export default function ResourcesPage() {
         </section>
 
         {/* SECTION 2: FEATURES BAR */}
-        <section className="bg-white lg:border-b border-gray-200 pt-6 px-4 sm:px-6 lg:px-8 lg:pb-6">
-          <div className="max-w-7xl mx-auto grid grid-cols-2 lg:flex lg:flex-row justify-between items-start lg:items-center gap-6 lg:gap-0">
+        <section className="bg-white lg:border-b border-gray-200 pt-6 lg:pb-6">
+          <div className="max-w-[1440px] px-4 sm:px-6 xl:px-10 mx-auto grid grid-cols-2 lg:flex lg:flex-row justify-between items-start lg:items-center gap-6 lg:gap-0">
             {features.map((feature, index) => (
               <div key={index} className="flex items-start gap-4 w-full lg:w-auto relative group">
                 <div className="w-5 h-5 lg:w-11 lg:h-11 bg-[#FF6B35] text-white rounded-full flex items-center justify-center shrink-0">
@@ -200,7 +200,7 @@ export default function ResourcesPage() {
 
         {/* SECTION 3: GUIDES AND TOOLS GRID */}
         <section className="py-12 bg-white">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="max-w-[1440px] px-4 sm:px-6 xl:px-10 mx-auto">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <span className="text-brand font-bold text-md uppercase tracking-widest block mb-2">
                 Explore Our Resources
@@ -246,7 +246,7 @@ export default function ResourcesPage() {
 
         {/* SECTION 4: QUICK LINKS */}
         <section className="py-16 bg-[#FFF0E8]/60 border-t border-b border-slate-100">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="max-w-[1440px] px-4 sm:px-6 xl:px-10 mx-auto">
             <div className="text-center max-w-xl mx-auto mb-10">
               <span className="text-brand font-bold text-md uppercase tracking-widest block mb-2">
                 Quick Links
@@ -310,7 +310,7 @@ export default function ResourcesPage() {
 
         {/* SECTION 5: SPECIALIST SUPPORT */}
         <section className="relative w-full py-12 sm:py-16 lg:py-0 bg-white lg:my-16">
-          <div className="w-full max-w-[1480px] mx-auto px-4 sm:px-12 xl:px-16">
+          <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-6 xl:px-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center">
               {/* Left Column: Specialist Photo with Script Overlay */}
               <div className="lg:col-span-6">
@@ -339,7 +339,7 @@ export default function ResourcesPage() {
                 </p>
                 <Link
                   href="/financing"
-                  className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-4 text-sm lg:px-7 py-3.5 lg:text-base font-bold text-[#002D42] hover:bg-[#002D42] hover:text-white shadow-lg shadow-[#FF6B35]/20 transition-all duration-300 "
+                  className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-4 text-sm lg:px-7 py-3.5 lg:text-base font-bold text-white hover:bg-[#002D42] hover:text-white shadow-lg shadow-[#FF6B35]/20 transition-all duration-300 "
                 >
                   <span>Talk to an Auto Financing Specialist</span>
                   <ArrowRight className="h-4 w-4 stroke-[2.5]" />
@@ -379,7 +379,7 @@ export default function ResourcesPage() {
             </div>
           </div>
 
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto relative z-10">
+          <div className="max-w-[1440px] px-4 sm:px-6 xl:px-10 mx-auto relative z-10">
             <div className="max-w-xl">
               <h2 className="text-2xl sm:text-4xl text-white font-extrabold tracking-tight mb-3">
                 Start Your Journey Today.
@@ -389,7 +389,7 @@ export default function ResourcesPage() {
               </p>
               <Link
                 href="/financing"
-                className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-7 py-3.5 text-base font-bold text-[#002D42] hover:bg-[#002D42] hover:text-white shadow-lg shadow-[#FF6B35]/20 transition-all duration-300 "
+                className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-7 py-3.5 text-base font-bold text-white hover:bg-[#002D42] hover:text-white shadow-lg shadow-[#FF6B35]/20 transition-all duration-300 "
               >
                 <span>Start my auto financing quiz</span>
                 <ArrowRight className="h-4 w-4 stroke-[2.5]" />

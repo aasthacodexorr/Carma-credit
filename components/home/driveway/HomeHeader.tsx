@@ -214,7 +214,7 @@ const HomeHeader = () => {
             <span className="hidden xl:inline">{PHONE_DISPLAY}</span>
             <span className="xl:hidden">Call</span>
           </a>
-          <Link href={"/financing"} className="bg-[#FF6B35] text-[#002D42] font-bold py-3 px-5 rounded-full hover:bg-[#002D42] hover:text-white transition-colors flex items-center gap-2">
+          <Link href={"/financing"} className="bg-[#FF6B35] text-white font-bold py-3 px-5 rounded-full hover:bg-[#002D42] hover:text-white transition-colors flex items-center gap-2">
             Start My 2-Minute Quiz
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
           </Link>
@@ -222,7 +222,7 @@ const HomeHeader = () => {
       </div>
 
       {/* Mobile / tablet */}
-      <div className="flex h-[56px] items-center justify-between gap-3 px-3 sm:px-4 xl:hidden">
+      <div className="flex h-[56px] items-center justify-between gap-3 px-2 sm:px-4 xl:hidden">
         <button
           type="button"
           onClick={() => setMobileOpen((v) => !v)}

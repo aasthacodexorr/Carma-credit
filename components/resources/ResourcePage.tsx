@@ -68,7 +68,7 @@ const ResourcePage = ({ title, eyebrow, intro, children }: ResourcePageProps) =>
           <div className="mx-auto mt-12 max-w-[960px]">
             <Link
               href="/financing"
-              className="inline-flex h-12 items-center justify-center rounded-full bg-[#FF6B35] px-8 text-[16px] font-bold text-[#002D42] transition-colors hover:bg-[#002D42] hover:text-white"
+              className="inline-flex h-12 items-center justify-center rounded-full bg-[#FF6B35] px-8 text-[16px] font-bold text-white transition-colors hover:bg-[#002D42] hover:text-white"
             >
               Get Pre-Approved
             </Link>

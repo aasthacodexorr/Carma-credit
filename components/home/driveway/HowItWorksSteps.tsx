@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { CarFront, ArrowRight, ArrowDown } from "lucide-react";
+import { CarFront, ArrowRight } from "lucide-react";
 
 const HowItWorksSteps = () => {
   const steps = [
@@ -35,70 +35,42 @@ const HowItWorksSteps = () => {
   ];
 
   return (
-    <section className="w-full bg-[#F3F3F3] py-10 text-[#002D42]">
-      <div className="mx-auto max-w-[1480px] px-6 text-center sm:px-12 xl:px-16">
+    <section className="w-full bg-white pt-0 pb-6 text-[#002D42] sm:py-0">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
         {/* Section Header */}
-        {/* <span className="text-base font-bold uppercase tracking-widest text-[#002D42]">
-        
-        </span> */}
-  
-        <h2 className="mt-2 text-3xl font-black tracking-tight text-[#002D42] sm:text-4xl md:text-5xl">
-            How It Works
+        <h2 className="text-left lg:text-center text-3xl font-extrabold tracking-tight text-[#002D42] sm:text-4xl">
+          How it works
         </h2>
 
         {/* Steps Grid */}
-        <div className="mt-14 lg:mt-10 grid gap-24 md:grid-cols-2 md:gap-8 lg:grid-cols-4 lg:gap-8">
-          {steps.map((item, index) => (
+        <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {steps.map((item) => (
             <div
               key={item.stepNum}
-              className="relative flex flex-col items-center px-4 pt-0 lg:px-8 lg:pt-10"
+              className="flex flex-col items-start rounded-xl border border-slate-200 bg-white p-6 text-left shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition-all duration-200 hover:border-slate-300 hover:shadow-sm sm:p-7"
             >
-              {/* Desktop Arrow */}
-              {index < steps.length - 1 && (
-                <ArrowRight
-                  className="absolute -right-5 top-[84px] z-20 hidden h-7 w-7 text-[#002D42] lg:block"
-                  strokeWidth={2}
-                />
-              )}
-
-              {/* Mobile Arrow */}
-              {index < steps.length - 1 && (
-                <ArrowDown
-                  className="absolute bottom-[-53px] left-1/2 z-20 block h-6 w-6 -translate-x-1/2 text-[#002D42] lg:hidden"
-                  strokeWidth={2}
-                />
-              )}
-
-              {/* Icon & Badge */}
-              <div className="relative mt-2">
-                {/* Step Badge */}
-                <div className="absolute -top-3 left-1/2 z-10 flex h-7 w-7 -translate-x-1/2 items-center justify-center rounded-full bg-[#FF6B35] text-xs font-black text-[#002D42] shadow-md ring-4 ring-white">
-                  {item.stepNum}
-                </div>
-
-                {/* Icon Container */}
-                <div className="flex h-24 w-24 items-center justify-center rounded-full bg-[#FFF0E8]">
-                  {item.icon ? (
-                    <Image
-                      src={item.icon}
-                      alt=""
-                      width={40}
-                      height={40}
-                      className="h-10 w-10 object-contain"
-                    />
-                  ) : (
-                    <CarFront className="h-10 w-10 text-[#FF6B35]" strokeWidth={1.5}  />
-                  )}
-                </div>
+              {/* Icon */}
+              <div className="flex h-12 w-12">
+                {item.icon ? (
+                  <Image
+                    src={item.icon}
+                    alt=""
+                    width={32}
+                    height={32}
+                    className="h-full w-full object-contain"
+                  />
+                ) : (
+                  <CarFront className="h-full w-full text-[#FF6B35]" strokeWidth={1.75} />
+                )}
               </div>
 
               {/* Title */}
-              <h3 className="mt-6 text-lg font-bold text-[#002D42]">
+              <h3 className="mt-5 text-lg font-bold leading-snug text-[#002D42]">
                 {item.title}
               </h3>
 
               {/* Description */}
-              <p className="mt-2 max-w-xs text-base font-medium leading-relaxed text-[#555555]">
+              <p className="mt-2 text-sm font-normal leading-relaxed text-[#555555] sm:text-[15px]">
                 {item.description}
               </p>
             </div>
@@ -106,10 +78,10 @@ const HowItWorksSteps = () => {
         </div>
 
         {/* CTA */}
-        <div className="mt-12">
+        <div className="mt-8 flex justify-start lg:justify-center">
           <Link
             href="/financing"
-            className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-4 text-base font-bold text-[#002D42] shadow-xl shadow-[#FF6B35]/20 transition-all duration-300 hover:bg-[#002D42] hover:text-white"
+            className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-3.5 text-base font-bold text-white shadow-md shadow-[#FF6B35]/20 transition-all duration-200 hover:bg-[#002D42] hover:text-white"
           >
             <span>Start My 2-Minute Quiz</span>
             <ArrowRight className="h-4 w-4" />

@@ -120,7 +120,7 @@ export default function UnderstandingCreditPage() {
           </div>
 
           {/* TEXT CONTENT — sits cleanly on its own on mobile, overlays the masked image on desktop */}
-          <div className="relative z-20 mx-auto w-full max-w-[1480px] px-6 pt-10 pb-8 sm:px-12 sm:pt-14 xl:px-16 lg:py-0">
+          <div className="relative z-20 mx-auto w-full max-w-[1440px] px-4 pt-10 pb-8 sm:px-6 sm:pt-14 xl:px-10 lg:py-0">
             <div className="max-w-xl">
 
               <div className="mb-2">
@@ -143,7 +143,7 @@ export default function UnderstandingCreditPage() {
               <div className="mb-8">
                 <Link
                   href="/financing"
-                  className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-4 text-base font-bold text-[#002D42] hover:bg-[#002D42] hover:text-white shadow-lg shadow-[#FF6B35]/20 transition-all duration-300  group"
+                  className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-4 text-base font-bold text-white hover:bg-[#002D42] hover:text-white shadow-lg shadow-[#FF6B35]/20 transition-all duration-300  group"
                 >
                   <span>Check My Credit Score</span>
                   <ArrowRight className="h-5 w-5 stroke-[2.5] group-hover:translate-x-1 transition-transform" />
@@ -169,7 +169,7 @@ export default function UnderstandingCreditPage() {
 
         {/* ================= SECTION 2: WHAT IS A CREDIT SCORE ================= */}
         <section className="py-10 lg:py-16 bg-white">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
             <div className="text-center max-w-2xl mx-auto mb-16">
               <span className="text-brand uppercase tracking-widest text-base font-bold block mb-2">
                 THE BASICS
@@ -232,7 +232,7 @@ export default function UnderstandingCreditPage() {
 
         {/* ================= SECTION 3: CREDIT SCORE RANGES ================= */}
         <section className="py-20 bg-[#FFF0E8]">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto text-center">
+          <div className="mx-auto max-w-[1440px] px-4 text-center sm:px-6 xl:px-10">
             <span className="text-base font-bold tracking-widest text-brand uppercase mb-2 block">
               CREDIT SCORE RANGES
             </span>
@@ -308,7 +308,7 @@ export default function UnderstandingCreditPage() {
 
         {/* ================= SECTION 4: FAQ / COMMON QUESTIONS ================= */}
         <section className="pt-16 pb-4 bg-white">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
             <div className="text-center mb-12">
               <span className="text-base font-bold tracking-widest text-brand uppercase mb-2 block">
                 COMMON QUESTIONS
@@ -326,7 +326,7 @@ export default function UnderstandingCreditPage() {
 
         {/* ================= SECTION 5: STILL HAVE QUESTIONS BANNER ================= */}
         <section className="py-12 bg-white">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
             <div className="bg-[#FFF0E8] border border-orange-100 rounded-3xl p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="flex items-center gap-5 text-center md:text-left flex-col md:flex-row">
                 <div className="w-14 h-14 rounded-full bg-white shadow-sm flex items-center justify-center text-[#FF6B35] flex-shrink-0">
@@ -344,7 +344,7 @@ export default function UnderstandingCreditPage() {
                   </p>
                 </div>
               </div>
-              <Link href={"/financing"} className="bg-[#FF6B35]  text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold px-6 py-3.5 rounded-full shadow-md text-base whitespace-nowrap transition-all">
+              <Link href={"/financing"} className="bg-[#FF6B35]  text-white hover:bg-[#002D42] hover:text-white font-semibold px-6 py-3.5 rounded-full shadow-md text-base whitespace-nowrap transition-all">
                 Talk to a Credit Specialist →
               </Link>
             </div>
@@ -382,7 +382,7 @@ export default function UnderstandingCreditPage() {
           </div>
 
           {/* Content on the Dark Left Side */}
-          <div className="relative z-10 w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative z-10 mx-auto w-full max-w-[1440px] px-4 sm:px-6 xl:px-10">
             <div className="max-w-xl lg:max-w-2xl xl:max-w-3xl flex flex-col items-start justify-center">
               <span className="text-sm uppercase tracking-widest font-bold block mb-2 text-brand">
                 Ready to move forward?
@@ -399,7 +399,7 @@ export default function UnderstandingCreditPage() {
               <div>
                 <Link
                   href={"/financing"}
-                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
+                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-white hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
                 >
                   <span>Start my auto financing quiz</span>
                   <ArrowRight className="w-4 h-4" />

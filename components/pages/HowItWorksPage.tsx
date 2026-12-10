@@ -115,7 +115,7 @@ export default function HowItWorksPage() {
           </div>
 
           {/* TEXT CONTENT — sits cleanly on its own on mobile, overlays the masked image on desktop */}
-          <div className="relative z-20 mx-auto w-full max-w-[1480px] px-6 pt-10 pb-8 sm:px-12 sm:pt-14 xl:px-16 lg:py-0">
+          <div className="relative z-20 mx-auto w-full max-w-[1440px] px-4 pt-10 pb-8 sm:px-6 sm:pt-14 xl:px-10 lg:py-0">
             <div className="max-w-xl">
               <div className="mb-2">
                 <span className="text-[15px] font-bold tracking-[0.18em] text-brand uppercase">
@@ -137,7 +137,7 @@ export default function HowItWorksPage() {
               <div className="mb-8">
                 <Link
                   href="/financing"
-                  className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-4 text-base font-bold text-[#002D42] hover:bg-[#002D42] hover:text-white shadow-lg shadow-[#FF6B35]/20 transition-all duration-300  group"
+                  className="inline-flex items-center space-x-2 rounded-full bg-[#FF6B35] px-8 py-4 text-base font-bold text-white hover:bg-[#002D42] hover:text-white shadow-lg shadow-[#FF6B35]/20 transition-all duration-300  group"
                 >
                   <span>Start My Auto Financing Quiz</span>
                   <ArrowRight className="h-5 w-5 stroke-[2.5] group-hover:translate-x-1 transition-transform" />
@@ -163,7 +163,7 @@ export default function HowItWorksPage() {
         {/* SECTION 2: 4-STEP PROCESS */}
         {/* ========================================================================= */}
         <section className="py-10 sm:py-16 bg-white">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
 
             <div className="text-center max-w-2xl mx-auto mb-10">
               <span className="text-brand uppercase tracking-widest text-base font-bold block mb-2">
@@ -222,7 +222,7 @@ export default function HowItWorksPage() {
 
         {/* ================= SECTION 3: WHY CHOOSE CARMA CREDIT ================= */}
         <section className="bg-[#FFF0E8] py-10 lg:py-20">
-          <div className="max-w-[1480px] px-6 sm:px-12 xl:px-16 mx-auto">
+          <div className="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
 
             <h2 className="text-3xl font-extrabold text-center text-[#002D42] mb-12">
               Why Choose Carma Credit?
@@ -310,7 +310,7 @@ export default function HowItWorksPage() {
           </div>
 
           {/* Content on the Dark Left Side */}
-          <div className="relative z-10 w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative z-10 mx-auto w-full max-w-[1440px] px-4 sm:px-6 xl:px-10">
             <div className="max-w-xl lg:max-w-2xl xl:max-w-3xl flex flex-col items-start justify-center">
 
               <h2 className="text-2xl sm:text-3xl lg:text-[34px] xl:text-[38px] font-extrabold text-white tracking-tight leading-tight mb-2 sm:mb-3 whitespace-normal lg:whitespace-nowrap">
@@ -324,7 +324,7 @@ export default function HowItWorksPage() {
               <div>
                 <a
                   href="/financing"
-                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-[#002D42] hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
+                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-2.5 sm:py-3 rounded-full bg-[#FF6B35]  active:bg-[#002D42] text-white hover:bg-[#002D42] hover:text-white font-semibold text-[13.5px] sm:text-[14.5px] transition-colors duration-150 shadow-md"
                 >
                   <span>Start My Auto Financing Quiz</span>
                   <span className="text-base leading-none">→</span>
