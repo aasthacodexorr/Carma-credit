@@ -29,7 +29,7 @@ const HomePage = () => {
         <TrustPerksBar/>
         <HowItWorksSteps/>
         <CreditScoreBanner/>
-        <CreditSpecialists/>
+        {/* <CreditSpecialists/> */}
         {/* <ShopWithConfidence />
         <SellSection />
         <DriversSeat /> */}
